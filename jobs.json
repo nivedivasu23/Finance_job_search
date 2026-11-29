@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-11-28T20:59:37.992368+00:00",
+  "updated_at": "2026-11-29T02:12:17.622056+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 27,
   "jobs": [
-    {
-      "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
-      "title": "Finance Intern - Remote",
-      "company": "Sprinto",
-      "location": "Remote · India eligible",
-      "date": "2026-11-21",
-      "type": "Internship / Trainee",
-      "level": "Fresher / Intern",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": true,
-      "fit_score": 92,
-      "url": "https://himalayas.app/companies/sprinto/jobs/finance-intern-remote?utm_source=api",
-      "skills": [
-        "Accounting",
-        "Forecasting",
-        "Budgeting",
-        "Accounts payable",
-        "Accounts receivable",
-        "Audit",
-        "QuickBooks"
-      ],
-      "summary": "Sprinto is an Autonomous Trust Platform that centralizes trust requirements across security frameworks, vendors, and customers. Sprinto autonomously executes tasks needed to maintain trust across compliance, audits, risk management, vendor risk, privacy, and AI governance, enabling organizations to maintain a strong, reliable trust posture without draining operational bandwidth and resources on repetitive tasks. Backed by top-tier investors such as Accel, Elevation, and Blume Ventures, we’ve raised $31.8M in funding to fuel our mission. Trusted by over 4,000 organizations across 75 countries , Sprinto helps organizations stay audit-ready, manage real-time risks, and scale fearlessly. With 300+ native integrations and AI-driven automation, S",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Best matches"
-    },
     {
       "id": "him:https://himalayas.app/companies/adm-group/jobs/finance-administrator-entry-level-remote-mumbai",
       "title": "Finance Administrator - Entry level (Remote - Mumbai)",
@@ -47,6 +20,33 @@
         "Accounting"
       ],
       "summary": "We’re looking for a highly skilled, detail-oriented Administrator to join our dynamic team; in this role, you’ll play a key part in ensuring the compliance and accuracy of procurement activities, supporting order and invoice processes end-to-end, and maintaining effective communication with both internal and external stakeholders. You’ll thrive if you enjoy working in a fast-paced environment, take pride in getting the details right, and naturally look for ways to improve processes, with the core purpose of the role being to ensure robust procurement compliance by verifying documentation, resolving discrepancies, supporting invoice processing and order closure, and enabling smooth stakeholder communication through strong process management ",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Best matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
+      "title": "Finance Intern - Remote",
+      "company": "Sprinto",
+      "location": "Remote · India eligible",
+      "date": "2026-11-21",
+      "type": "Internship / Trainee",
+      "level": "Fresher / Intern",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": true,
+      "fit_score": 86,
+      "url": "https://himalayas.app/companies/sprinto/jobs/finance-intern-remote?utm_source=api",
+      "skills": [
+        "Accounting",
+        "Forecasting",
+        "Budgeting",
+        "Accounts payable",
+        "Accounts receivable",
+        "Audit",
+        "QuickBooks"
+      ],
+      "summary": "Sprinto is an Autonomous Trust Platform that centralizes trust requirements across security frameworks, vendors, and customers. Sprinto autonomously executes tasks needed to maintain trust across compliance, audits, risk management, vendor risk, privacy, and AI governance, enabling organizations to maintain a strong, reliable trust posture without draining operational bandwidth and resources on repetitive tasks. Backed by top-tier investors such as Accel, Elevation, and Blume Ventures, we’ve raised $31.8M in funding to fuel our mission. Trusted by over 4,000 organizations across 75 countries , Sprinto helps organizations stay audit-ready, manage real-time risks, and scale fearlessly. With 300+ native integrations and AI-driven automation, S",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -425,28 +425,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/altisource/jobs/analyst-accounts-payable",
-      "title": "Analyst, Accounts Payable",
-      "company": "Altisource",
-      "location": "Remote · India eligible",
-      "date": "2026-11-21",
-      "type": "Accounting / AP-AR",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 54,
-      "url": "https://himalayas.app/companies/altisource/jobs/analyst-accounts-payable?utm_source=api",
-      "skills": [
-        "Accounts payable",
-        "Audit"
-      ],
-      "summary": "· Receiving and verifying invoices from vendors and suppliers. · Understand India vendor withholding Tax percentage and deductions. . Processing payments to vendors as per company policies. · Reconciling payable reports each month to confirm that all amounts paid were accurate · Solving payment or invoice discrepancies and documentation. · Experience on preparing monthly/annual schedules to Balance sheet. · Able to manage the Internal/External/Sox Audit. B. Com/MBA- Finance with 2 or more Years of Experience in Accounts Payable. WORKING AT ALTISOURCE ADVANTAGES Prosperity Competitive salary based on your experience and skills – we believe the top talent deserves the top rupee Good Health Comprehensive insurance plans ;- Medical insurance fo",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/menafoods/jobs/accountant-and-data-entry-specialist",
       "title": "Accountant and Data Entry Specialist",
       "company": "MENAFoods",
@@ -637,6 +615,28 @@
         "QuickBooks"
       ],
       "summary": "Note: We are exclusively hiring for this role in the Philippines or India through our Employer of Record, Rippling. We are not vetting U.S. applicants at this time. You will receive full local statutory benefits compliant with your country of residence. Keep the Numbers Behind a Growing Ecosystem Accurate, On Time and Running Smoothly Do you love clean books, a closed reconciliation, and a process that runs the same way every time? At New Law Business Model (NLBM), we help people make informed legal and financial decisions through education, advisory services, and technology. Our businesses include Eyes Wide Open Collective, the Personal Family Lawyer network, LIFTed Advisors, and Whole Truth Media. We’re growing, and we’re building our Fin",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/altisource/jobs/analyst-accounts-payable",
+      "title": "Analyst, Accounts Payable",
+      "company": "Altisource",
+      "location": "Remote · India eligible",
+      "date": "2026-11-21",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 48,
+      "url": "https://himalayas.app/companies/altisource/jobs/analyst-accounts-payable?utm_source=api",
+      "skills": [
+        "Accounts payable",
+        "Audit"
+      ],
+      "summary": "· Receiving and verifying invoices from vendors and suppliers. · Understand India vendor withholding Tax percentage and deductions. . Processing payments to vendors as per company policies. · Reconciling payable reports each month to confirm that all amounts paid were accurate · Solving payment or invoice discrepancies and documentation. · Experience on preparing monthly/annual schedules to Balance sheet. · Able to manage the Internal/External/Sox Audit. B. Com/MBA- Finance with 2 or more Years of Experience in Accounts Payable. WORKING AT ALTISOURCE ADVANTAGES Prosperity Competitive salary based on your experience and skills – we believe the top talent deserves the top rupee Good Health Comprehensive insurance plans ;- Medical insurance fo",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
