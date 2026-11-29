@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T10:35:09.087626+00:00",
+  "updated_at": "2026-11-29T19:22:15.425955+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 27,
+  "total": 28,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/adm-group/jobs/finance-administrator-entry-level-remote-mumbai",
@@ -119,6 +119,32 @@
         "QuickBooks"
       ],
       "summary": "Roles and Responsibilities Review vouchers, invoice, staff reimbursement and bills for accuracy Assist Admin & Accounts Officer – On Multiple projects to process the payments and documents such as invoices, journal vouchers, employee reimbursements, and statements. Retrieves system reports. Ensuring all payments amounts & records are accurate. Maintenance of both electronic and hard copies of financial reports including vouchers, receipts and supporting documents Performs related work as assigned. Reconciles transactions, financial data, and other information to an automated accounting system. Taking ownership for the relevant work and being available for performance review and periodic meetings Required Skills & Experience: Bachelor’s degr",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/unity/jobs/payroll-accountant",
+      "title": "Payroll Accountant",
+      "company": "Unity",
+      "location": "Remote · India eligible",
+      "date": "2026-11-29",
+      "type": "Accounting / AP-AR",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 72,
+      "url": "https://himalayas.app/companies/unity/jobs/payroll-accountant?utm_source=api",
+      "skills": [
+        "Excel",
+        "SAP",
+        "Accounting",
+        "Financial reporting",
+        "Payroll",
+        "QuickBooks"
+      ],
+      "summary": "The opportunity We are seeking a detail-oriented and experienced Payroll Accountant to join our finance team. The ideal candidate will be responsible for managing the accounting and financial aspects of payroll, including ensuring accurate payroll entries, reconciliationsThis role focuses on the accounting and financial reporting related to payroll rather than the actual processing of payroll. A strong understanding of payroll accounting, tax regulations, and financial systems is essential. What you’ll be doing Record and reconcile payroll transactions in the general ledger, ensuring accuracy and compliance with accounting standards. Prepare payroll-related journal entries, including salary expenses, payroll taxes, benefits, and other deduc",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -648,7 +674,7 @@
     "configured": 52,
     "successful": 46,
     "failed": 6,
-    "with_matches": 18
+    "with_matches": 19
   },
   "sources": [
     {
@@ -810,7 +836,7 @@
     {
       "source": "Himalayas/accounting/p1",
       "status": "ok",
-      "matches": 2
+      "matches": 3
     },
     {
       "source": "Himalayas/accounting/p2",
@@ -880,7 +906,7 @@
     {
       "source": "Himalayas/tax/p1",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     },
     {
       "source": "Himalayas/tax/p2",
