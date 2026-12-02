@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T21:23:27.060671+00:00",
+  "updated_at": "2026-12-02T17:31:11.452160+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 39,
+  "total": 46,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/adm-group/jobs/finance-administrator-entry-level-remote-mumbai",
@@ -126,6 +126,44 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/finance-expert-investment-specialist",
+      "title": "Finance Expert - Investment Specialist",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Finance Analyst / FP&A",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 72,
+      "url": "https://himalayas.app/companies/mercor/jobs/finance-expert-investment-specialist?utm_source=api",
+      "skills": [],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Portuguese / Brazilian Finance Professional Type: Contract Compensation: $80/hour Location: Remote Duration: Minimum four weeks Commitment: 10+ hours/week Role Responsibilities Evaluate financial models and strategies in hedge funds, private equity, and venture capital. Review and provide insights on investment banking and corporate finance projects. Collaborate with AI research teams to enhance financial data analysis. Work independently and asynchronously to meet deadlines and improve fi",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/french-finance-specialist-expert",
+      "title": "French Finance Specialist - Expert",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Finance Analyst / FP&A",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 72,
+      "url": "https://himalayas.app/companies/mercor/jobs/french-finance-specialist-expert?utm_source=api",
+      "skills": [],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: French Finance Professional Type: Contract Compensation: $80–$100/hour Location: Remote Duration: Minimum four weeks Commitment: 10+ hours/week Role Responsibilities Evaluate financial models and strategies to enhance AI model training and outcomes. Review and analyze complex financial data for alignment with industry standards. Provide structured feedback to AI research teams to improve training data quality. Collaborate with subject matter experts to ensure consistency and accuracy in fi",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "him:https://himalayas.app/companies/mercor/jobs/arabic-finance-expert-mcqa-specialist",
       "title": "Arabic Finance Expert - MCQA Specialist",
       "company": "Mercor",
@@ -207,8 +245,8 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-48-hr",
-      "title": "Accounting Specialist - Fully Remote | Upto $48/hr",
+      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-expert-cpa-required",
+      "title": "Accounting Expert - CPA Required",
       "company": "Mercor",
       "location": "Remote · India eligible",
       "date": "2026-12-01",
@@ -217,32 +255,13 @@
       "experience": "Minimum 2 years mentioned",
       "fresher_confirmed": false,
       "fit_score": 72,
-      "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-48-hr?utm_source=api",
+      "url": "https://himalayas.app/companies/mercor/jobs/accounting-expert-cpa-required?utm_source=api",
       "skills": [
-        "Accounting"
+        "Accounting",
+        "Audit",
+        "IFRS"
       ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Chinese (Traditional) Finance Type: Contract Compensation: $40–$49/hour Location: Remote Role Responsibilities Write original multiple-choice questions on Taiwanese or Hong Kong accounting, auditing, and tax in Chinese (Traditional) . Draft exam-style questions with ten answer options and a worked solution. Utilize your professional expertise to ensure high-quality content. Work independently and asynchronously with flexible hours to meet deadlines. Qualifications Must-Hav",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-29-hr",
-      "title": "Accounting Specialist - Fully Remote | Upto $29/hr",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-01",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 72,
-      "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-29-hr?utm_source=api",
-      "skills": [
-        "Accounting"
-      ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Arabic Finance Type: Contract Compensation: $24–$30/hour Location: Remote Role Responsibilities Write original multiple-choice questions on accounting , auditing , and tax in Arabic for an AI evaluation dataset . Draft exam-style questions from professional expertise, each with ten answer options and a worked solution. Work independently with flexible hours to meet deadlines and improve AI model performance . Qualifications Must-Have Master's or higher in finance , account",
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Accounting Expert Type: Contract Compensation: $85/hour Location: Remote Commitment: 10–20 hours/week Role Responsibilities Evaluate and compare AI-generated responses to accounting prompts, ensuring alignment with professional standards. Analyze model reasoning and thought processes to inform judgment and decision-making. Clearly explain output superiority, citing correctness, standards compliance ( GAAP/IFRS ), and reasoning quality. Provide written feedback to the research team to impro",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -291,23 +310,149 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/financial-analyst-fully-remote-up-to-85-hr",
-      "title": "Financial Analyst - Fully Remote | Up to $85/hr",
+      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-48-hr",
+      "title": "Accounting Specialist - Fully Remote | Upto $48/hr",
       "company": "Mercor",
       "location": "Remote · India eligible",
       "date": "2026-12-01",
+      "type": "Accounting / AP-AR",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 72,
+      "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-48-hr?utm_source=api",
+      "skills": [
+        "Accounting"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Chinese (Traditional) Finance Type: Contract Compensation: $40–$49/hour Location: Remote Role Responsibilities Write original multiple-choice questions on Taiwanese or Hong Kong accounting, auditing, and tax in Chinese (Traditional) . Draft exam-style questions with ten answer options and a worked solution. Utilize your professional expertise to ensure high-quality content. Work independently and asynchronously with flexible hours to meet deadlines. Qualifications Must-Hav",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-29-hr",
+      "title": "Accounting Specialist - Fully Remote | Upto $29/hr",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Accounting / AP-AR",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 72,
+      "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-29-hr?utm_source=api",
+      "skills": [
+        "Accounting"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Arabic Finance Type: Contract Compensation: $24–$30/hour Location: Remote Role Responsibilities Write original multiple-choice questions on accounting , auditing , and tax in Arabic for an AI evaluation dataset . Draft exam-style questions from professional expertise, each with ten answer options and a worked solution. Work independently with flexible hours to meet deadlines and improve AI model performance . Qualifications Must-Have Master's or higher in finance , account",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/finance-expert-hedge-fund-specialist",
+      "title": "Finance Expert - Hedge Fund Specialist",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-02",
       "type": "Finance Analyst / FP&A",
       "level": "0–2 years",
       "experience": "Minimum 2 years mentioned",
       "fresher_confirmed": false,
       "fit_score": 72,
-      "url": "https://himalayas.app/companies/mercor/jobs/financial-analyst-fully-remote-up-to-85-hr?utm_source=api",
+      "url": "https://himalayas.app/companies/mercor/jobs/finance-expert-hedge-fund-specialist?utm_source=api",
+      "skills": [],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Mandarin Finance Professional Type: Contract Compensation: $80/hour Location: Remote Duration: Minimum four weeks Commitment: 10+ hours/week Role Responsibilities Evaluate financial models and strategies for accuracy and effectiveness. Review and provide insights on AI-generated financial content . Collaborate with AI research teams to improve model outputs. Develop benchmarks for assessing financial data and solutions. Work independently and asynchronously to meet deadlines and project go",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/arabic-finance-expert-mcqa-writer",
+      "title": "Arabic Finance Expert - MCQA Writer",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-02",
+      "type": "Finance Analyst / FP&A",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 72,
+      "url": "https://himalayas.app/companies/mercor/jobs/arabic-finance-expert-mcqa-writer?utm_source=api",
       "skills": [
-        "Accounting",
-        "Audit",
-        "IFRS"
+        "Accounting"
       ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Accounting Expert Type: Contract Compensation: $85/hour Location: Remote Commitment: 10–20 hours/week Role Responsibilities Evaluate and compare AI-generated responses to accounting prompts to determine the superior output. Analyze model reasoning and thought processes using provided input files to inform judgments. Clearly explain output superiority, citing correctness, standards compliance ( GAAP/IFRS ), and reasoning quality. Provide written feedback to the research team to improve mode",
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Arabic Finance Type: Contract Compensation: $24–$30/hour Location: Remote Role Responsibilities Write original multiple-choice questions on accounting , auditing , and tax in Arabic for an AI evaluation dataset . Draft exam-style questions from professional expertise, each with ten answer options and a worked solution. Work independently with flexible hours to meet deadlines and improve AI model performance . Qualifications Must-Have Master's or higher in finance , account",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/korean-finance-expert-research",
+      "title": "Korean Finance Expert - Research",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-02",
+      "type": "Finance Analyst / FP&A",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 72,
+      "url": "https://himalayas.app/companies/mercor/jobs/korean-finance-expert-research?utm_source=api",
+      "skills": [],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Korean Finance Professional Type: Contract Compensation: $80/hour Location: Remote Duration: Minimum four weeks Commitment: 10+ hours/week Role Responsibilities Evaluate financial models and strategies to enhance AI model training in the finance domain. Review and analyze complex financial data to ensure accuracy and alignment with industry standards. Provide structured feedback to AI research teams to improve training data quality and performance. Collaborate with subject matter experts t",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/entrepreneur-cooperative/jobs/accountant-721272172",
+      "title": "Accountant",
+      "company": "Entrepreneur Cooperative",
+      "location": "Remote · India eligible",
+      "date": "2026-12-02",
+      "type": "Accounting / AP-AR",
+      "level": "0–2 years",
+      "experience": "Minimum 1 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 72,
+      "url": "https://himalayas.app/companies/entrepreneur-cooperative/jobs/accountant-721272172?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Accounts payable",
+        "Accounts receivable",
+        "QuickBooks",
+        "Financial statements"
+      ],
+      "summary": "★ PLEASE SUBMIT YOUR CV IN ENGLISH ★ Accountant Location: Remote - Mexico Work Arrangement: This is a fully remote (telecommute) position. Employment Type: Independent Contractor (ongoing) Industry: Accounting & Advisory Compensation: Competitive Schedule: To be confirmed Start Date: December 14, 2026 Experience: 1-3 years in full-cycle accounting English Proficiency: Professional proficiency in English required About the Company Our client is a U.S.-based accounting and advisory firm that supports established small and midsize businesses. It provides bookkeeping and foundational accounting, business-plan development, and fractional CFO support so owners have clear visibility into performance and can make better-informed decisions. The firm",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/rippling/jobs/tax-operations-specialist",
+      "title": "Tax Operations Specialist",
+      "company": "Rippling",
+      "location": "Remote · India eligible",
+      "date": "2026-12-02",
+      "type": "Audit / Tax",
+      "level": "0–2 years",
+      "experience": "Minimum 1 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 72,
+      "url": "https://himalayas.app/companies/rippling/jobs/tax-operations-specialist?utm_source=api",
+      "skills": [
+        "Reconciliation",
+        "Payroll"
+      ],
+      "summary": "About Rippling Rippling gives businesses one place to run HR, IT, and Finance. It brings together all of the workforce systems that are normally scattered across a company, like payroll, expenses, benefits, and computers. For the first time ever, you can manage and automate every part of the employee lifecycle in a single system. Take onboarding, for example. With Rippling , you can hire a new employee anywhere in the world and set up their payroll, corporate card, computer, benefits, and even third-party apps like Slack and Microsoft 365—all within 90 seconds. Based in San Francisco, CA, Rippling has raised $1.4B+ from the world’s top investors—including Kleiner Perkins, Founders Fund, Sequoia, Greenoaks, and Bedrock—and was named one of A",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -422,32 +567,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/entrepreneur-cooperative/jobs/accountant",
-      "title": "Accountant",
-      "company": "Entrepreneur Cooperative",
-      "location": "Remote · India eligible",
-      "date": "2026-11-19",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 1 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/entrepreneur-cooperative/jobs/accountant?utm_source=api",
-      "skills": [
-        "Excel",
-        "Accounting",
-        "Accounts payable",
-        "Accounts receivable",
-        "QuickBooks",
-        "Financial statements"
-      ],
-      "summary": "★ PLEASE SUBMIT YOUR CV IN ENGLISH ★ Accountant Location: Remote - Colombia Work Arrangement: This is a fully remote (telecommute) position. Employment Type: Independent Contractor (ongoing) Industry: Accounting & Advisory Compensation: Competitive Schedule: To be confirmed Start Date: December 14, 2026 Experience: 1-3 years in full-cycle accounting English Proficiency: Professional proficiency in English required About the Company Our client is a U.S.-based accounting and advisory firm that supports established small and midsize businesses. It provides bookkeeping and foundational accounting, business-plan development, and fractional CFO support so owners have clear visibility into performance and can make better-informed decisions. The fi",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/sage/jobs/accounts-payable-executive-finance",
       "title": "Accounts Payable Executive – Finance",
       "company": "Sage",
@@ -549,27 +668,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/mediaradar/jobs/billing-specialist",
-      "title": "Billing Specialist",
-      "company": "MediaRadar",
-      "location": "Remote · India eligible",
-      "date": "2026-11-19",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/mediaradar/jobs/billing-specialist?utm_source=api",
-      "skills": [
-        "GST"
-      ],
-      "summary": "Billing Specialist Location: West Bengal, Maharashtra, Gujarat (Remote) About MediaRadar MediaRadar equips marketing, sales and analytics leaders with the intelligence they need to stay ahead. Our platform delivers always-on, AI-enabled Creative, Competitive, Commercial and Market Intelligence—spanning ad strategy, media spend, creative assets and brand messaging across 30+ media channels and five million brands. With deep insights into more than 35 million ad and campaign assets and $280 billion in media spend, MediaRadar provides a single, interoperable source of truth that plugs seamlessly into enterprise analytics and AI systems. The result: faster, cleaner and more actionable intelligence that drives competitive advantage. About the Ro",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/adm-group/jobs/accounts-and-finance-operations-executive-remote-ahmedabad-4725437999",
       "title": "Accounts and Finance Operations Executive (Remote - Ahmedabad)",
       "company": "adm Group",
@@ -614,6 +712,25 @@
       "source": "Greenhouse",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Bengaluru",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/finance-expert-credentialed-specialist",
+      "title": "Finance Expert - Credentialed Specialist",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Finance Analyst / FP&A",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/mercor/jobs/finance-expert-credentialed-specialist?utm_source=api",
+      "skills": [],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Financial Professional Type: Contract Compensation: $100–$200/hour Location: Remote Role Responsibilities Review AI-generated outputs across a range of finance topics. Verify figures and rules against authoritative sources, including quantitative checks. Assess financial reasoning and provide structured feedback on model performance . Collaborate with researchers to assess and improve model performance . Work independently and asynchronously with flexible scheduling. Qualifications Must-Ha",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
       "match_group": "Possible matches"
     },
     {
@@ -730,6 +847,30 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/menafoods/jobs/accountant-and-data-entry-specialist",
+      "title": "Accountant and Data Entry Specialist",
+      "company": "MENAFoods",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/menafoods/jobs/accountant-and-data-entry-specialist?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Accounts payable",
+        "Accounts receivable"
+      ],
+      "summary": "This is a remote position. ​About MENAFoods MENAFoods is a leading on-demand grocery delivery service, revolutionizing the industry with its commitment to providing convenient and efficient shopping experiences. As our company continues to expand, we are seeking a dedicated and detail-oriented Accountant and Data Entry Specialist to join our remote team. Responsibilities 1. ​F inancial Record Management: Maintain and update financial records, including accounts payable, accounts receivable, and general ledger entries, ensuring accuracy and completeness. 2. Data Entry: Accurately enter financial data into our systems, adhering to established procedures and timelines. 3. Financial Analysis: Assist in preparing financial reports and analysis a",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "him:https://himalayas.app/companies/mercor/jobs/hindi-transcription-audit-specialist",
       "title": "Hindi Transcription Audit Specialist",
       "company": "Mercor",
@@ -751,20 +892,68 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "jobicy:165133",
-      "title": "Telecom Account Executive",
-      "company": "Canonical",
-      "location": "Anywhere",
-      "date": "2026-12-01",
+      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-workflow-analyst-ai-trainer",
+      "title": "Accounting Specialist - Workflow Analyst - AI Trainer",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-02",
       "type": "Accounting / AP-AR",
       "level": "Experience unconfirmed",
       "experience": "Not stated; verify with employer",
       "fresher_confirmed": false,
       "fit_score": 54,
-      "url": "https://jobicy.com/jobs/165133-telecom-account-executive",
-      "skills": [],
-      "summary": "We are looking for Telecom account executives with particular interest in these markets: Middle East, DACH region, Nordics, Eastern Europe, USA. For these roles, it is also preferable to be fluent in the local language. Open source software is the new default in the enterprise, and Canonical is the new challenger to major enterprise software vendors. We deliver better open source from the data center to cloud and edge. Our Linux distribution Ubuntu is now the leading platform for public cloud compute, and the favorite platform for software engineers, data scientists and AI developers. Our mission is to accelerate the adoption and quality of open source globally, and our goal is to ship the most software on the planet by cores. A tidal wave ",
-      "source": "Jobicy",
+      "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-workflow-analyst-ai-trainer?utm_source=api",
+      "skills": [
+        "Accounting",
+        "Audit"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Accounting Domain Intake — Shape Upcoming Accounting Engagements Type: Contract Compensation: $700 per task Location: Remote Role Responsibilities Complete a ~30-minute written intake about your accounting practice. Describe your day-to-day workflows, time allocation, and core role workflows. Explain the insider divisions of the accounting field, beyond textbook descriptions. Share the \"invisible\" aspects of your work often missed by outsiders. Provide detailed and specific responses; deta",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/financial-reporting-specialist-ai-trainer",
+      "title": "Financial Reporting Specialist - AI Trainer",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-02",
+      "type": "Finance Analyst / FP&A",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/mercor/jobs/financial-reporting-specialist-ai-trainer?utm_source=api",
+      "skills": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "MIS"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Domain Expert - Financial Reporting (Workiva) Type: Contract Compensation: $70–$100/hour Location: Remote Role Responsibilities Confirm a figure, tag, or disclosure in the filing is correct and traces back to its source, not just that it renders. Catch broken or stale links, mis-tagged XBRL elements, sign or period errors, and edits made outside the scope of the request. Judge completeness: when one number changes, ensure all affected statements, footnotes, and tags are updated. Distinguis",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/fp-a-specialist-budget-planning-ai-trainer",
+      "title": "FP&A Specialist - Budget Planning - AI Trainer",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-02",
+      "type": "Finance Analyst / FP&A",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/mercor/jobs/fp-a-specialist-budget-planning-ai-trainer?utm_source=api",
+      "skills": [
+        "Excel"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: FP&A Expert Type: Contract Compensation: $100/hour Location: Remote Role Responsibilities Build bottoms-up annual budgets and multi-year long-range plans with consolidation and approval paths. Produce rolling reforecasts of P&L , cash flow, and KPIs reflecting actuals and updated drivers. Develop headcount and capital expenditure plans with hiring pacing, project approvals, payback, and prioritization. Produce monthly management reporting packs with variance commentary and profitability an",
+      "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
       "match_group": "Possible matches"
@@ -789,50 +978,6 @@
         "Payroll"
       ],
       "summary": "We’re looking for an Accounts Assistant to take full responsibility for all bank and Inter-company reconciliations within the AGS EMEA Group. You will be an ambitious individual with a desire to start your career in a high performing corporate finance department. Responsibilities: To complete weekly bank reconciliations for designated AGS EMEA entities in various currencies. To ensure all reconciling items are investigated fully and cleared before current month end or detailed explanation on why outstanding provided for month end reconciliation. With the help and assistance of Senior Accountants to continually try to improve processes and tighten controls. To take responsible to follow up on any open items either with various teams includin",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/strada/jobs/oracle-payroll-delivery-specialist",
-      "title": "Oracle Payroll Delivery Specialist",
-      "company": "Strada",
-      "location": "Remote · India eligible",
-      "date": "2026-11-19",
-      "type": "Finance Operations",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 48,
-      "url": "https://himalayas.app/companies/strada/jobs/oracle-payroll-delivery-specialist?utm_source=api",
-      "skills": [
-        "Excel",
-        "Payroll"
-      ],
-      "summary": "Join us on a journey of endless possibilities At Strada , possibility isn’t just a promise – it’s the foundation of everything we do. We believe in unlocking potential for every colleague, creating a journey of growth, discovery, and impact. With the support, resources, and opportunities we provide, you’ll build a fulfilling future – working on meaningful projects that span industries and regions, contributing to outcomes that matter. Strada is a people, payroll, and technology leader simplifying international workforce management. Operating in 180+ countries, we design and deliver people-first solutions powered by cloud-based technology – helping organizations grow and enabling workforces to perform at their best. Learn more at Main Respon",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/strada/jobs/workday-payroll-analyst",
-      "title": "Workday Payroll Analyst",
-      "company": "Strada",
-      "location": "Remote · India eligible",
-      "date": "2026-11-19",
-      "type": "Finance Operations",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 48,
-      "url": "https://himalayas.app/companies/strada/jobs/workday-payroll-analyst?utm_source=api",
-      "skills": [
-        "Audit",
-        "Payroll"
-      ],
-      "summary": "Join us on a journey of endless possibilities At Strada , possibility isn’t just a promise – it’s the foundation of everything we do. We believe in unlocking potential for every colleague, creating a journey of growth, discovery, and impact. With the support, resources, and opportunities we provide, you’ll build a fulfilling future – working on meaningful projects that span industries and regions, contributing to outcomes that matter. Strada is a people, payroll, and technology leader simplifying international workforce management. Operating in 180+ countries, we design and deliver people-first solutions powered by cloud-based technology – helping organizations grow and enabling workforces to perform at their best. Learn more at To learn mo",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -890,10 +1035,10 @@
   ],
   "sources_checked": 46,
   "source_summary": {
-    "configured": 52,
+    "configured": 53,
     "successful": 46,
-    "failed": 6,
-    "with_matches": 22
+    "failed": 7,
+    "with_matches": 21
   },
   "sources": [
     {
@@ -1040,22 +1185,22 @@
     {
       "source": "Himalayas/finance/p1",
       "status": "ok",
-      "matches": 6
+      "matches": 11
     },
     {
       "source": "Himalayas/finance/p2",
       "status": "ok",
-      "matches": 2
+      "matches": 3
     },
     {
       "source": "Himalayas/finance/p3",
       "status": "ok",
-      "matches": 4
+      "matches": 3
     },
     {
       "source": "Himalayas/accounting/p1",
       "status": "ok",
-      "matches": 5
+      "matches": 8
     },
     {
       "source": "Himalayas/accounting/p2",
@@ -1065,12 +1210,12 @@
     {
       "source": "Himalayas/accounting/p3",
       "status": "ok",
-      "matches": 7
+      "matches": 3
     },
     {
       "source": "Himalayas/accounts payable/p1",
       "status": "ok",
-      "matches": 7
+      "matches": 8
     },
     {
       "source": "Himalayas/accounts payable/p2",
@@ -1080,17 +1225,17 @@
     {
       "source": "Himalayas/accounts payable/p3",
       "status": "ok",
-      "matches": 4
+      "matches": 5
     },
     {
       "source": "Himalayas/financial analyst/p1",
       "status": "ok",
-      "matches": 4
+      "matches": 8
     },
     {
       "source": "Himalayas/financial analyst/p2",
       "status": "ok",
-      "matches": 2
+      "matches": 4
     },
     {
       "source": "Himalayas/financial analyst/p3",
@@ -1100,12 +1245,12 @@
     {
       "source": "Himalayas/audit/p1",
       "status": "ok",
-      "matches": 6
+      "matches": 10
     },
     {
       "source": "Himalayas/audit/p2",
       "status": "ok",
-      "matches": 3
+      "matches": 1
     },
     {
       "source": "Himalayas/audit/p3",
@@ -1115,27 +1260,33 @@
     {
       "source": "Himalayas/bookkeeper/p1",
       "status": "ok",
-      "matches": 6
+      "matches": 7
     },
     {
       "source": "Himalayas/bookkeeper/p2",
+      "status": "ok",
+      "matches": 1
+    },
+    {
+      "source": "Himalayas/bookkeeper/p3",
       "status": "ok",
       "matches": 0
     },
     {
       "source": "Himalayas/tax/p1",
       "status": "ok",
-      "matches": 6
+      "matches": 11
     },
     {
       "source": "Himalayas/tax/p2",
       "status": "ok",
-      "matches": 4
+      "matches": 2
     },
     {
       "source": "Himalayas/tax/p3",
-      "status": "ok",
-      "matches": 2
+      "status": "failed",
+      "matches": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Remotive/global",
@@ -1145,7 +1296,7 @@
     {
       "source": "Jobicy/finance",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     },
     {
       "source": "Jobicy/accounting",
@@ -1169,7 +1320,8 @@
     "lever/airwallex: HTTP Error 404: Not Found",
     "ashby/retool: HTTP Error 404: Not Found",
     "ashby/remote: HTTP Error 404: Not Found",
-    "ashby/brex: HTTP Error 404: Not Found"
+    "ashby/brex: HTTP Error 404: Not Found",
+    "Himalayas/tax/p3: HTTP Error 429: Too Many Requests"
   ],
   "disclaimer": "Coverage is partial. Remote eligibility and fresher requirements must be confirmed with the employer."
 }
