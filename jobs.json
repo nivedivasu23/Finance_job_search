@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:45:01.951827+00:00",
+  "updated_at": "2026-12-05T02:29:38.428852+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 47,
   "jobs": [
@@ -51,28 +51,6 @@
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
       "match_group": "Best matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/globalization-partners/jobs/payroll-and-billing-specialist",
-      "title": "Payroll and Billing Specialist",
-      "company": "Globalization Partners",
-      "location": "Remote · India eligible",
-      "date": "2026-11-27",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 72,
-      "url": "https://himalayas.app/companies/globalization-partners/jobs/payroll-and-billing-specialist?utm_source=api",
-      "skills": [
-        "Accounting",
-        "Payroll"
-      ],
-      "summary": "About Us Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P, we’re dedicated to breaking down barriers to global business and creating opportunities for everyone, everywhere. Our diverse, remote-first teams are essential to our success. We empower our Dream Team members with flexibility and resources, fostering an environment where innovation thrives and every contribution is valued and celebrated. The work you do here will positively impact lives around the world. We stand by our promise: Opportunity Made Possible. In addition to competitive compensation and benefits, we invite you to join us in expandi",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
     },
     {
       "id": "him:https://himalayas.app/companies/mati-carbon/jobs/accounts-associate",
@@ -693,6 +671,28 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/globalization-partners/jobs/payroll-and-billing-specialist",
+      "title": "Payroll and Billing Specialist",
+      "company": "Globalization Partners",
+      "location": "Remote · India eligible",
+      "date": "2026-11-27",
+      "type": "Accounting / AP-AR",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 66,
+      "url": "https://himalayas.app/companies/globalization-partners/jobs/payroll-and-billing-specialist?utm_source=api",
+      "skills": [
+        "Accounting",
+        "Payroll"
+      ],
+      "summary": "About Us Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P, we’re dedicated to breaking down barriers to global business and creating opportunities for everyone, everywhere. Our diverse, remote-first teams are essential to our success. We empower our Dream Team members with flexibility and resources, fostering an environment where innovation thrives and every contribution is valued and celebrated. The work you do here will positively impact lives around the world. We stand by our promise: Opportunity Made Possible. In addition to competitive compensation and benefits, we invite you to join us in expandi",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "gh:stripe:8364868",
       "title": "Finance and Strategy Data Analyst",
       "company": "stripe",
@@ -1060,7 +1060,7 @@
     "configured": 53,
     "successful": 46,
     "failed": 7,
-    "with_matches": 21
+    "with_matches": 20
   },
   "sources": [
     {
@@ -1207,12 +1207,12 @@
     {
       "source": "Himalayas/finance/p1",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     },
     {
       "source": "Himalayas/finance/p2",
       "status": "ok",
-      "matches": 10
+      "matches": 11
     },
     {
       "source": "Himalayas/finance/p3",
