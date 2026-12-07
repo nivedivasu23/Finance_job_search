@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T20:39:06.042600+00:00",
+  "updated_at": "2026-12-07T02:37:44.874243+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 49,
+  "total": 50,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/adm-group/jobs/finance-administrator-entry-level-remote-mumbai",
@@ -51,32 +51,6 @@
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
       "match_group": "Best matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/unity/jobs/payroll-accountant",
-      "title": "Payroll Accountant",
-      "company": "Unity",
-      "location": "Remote · India eligible",
-      "date": "2026-11-29",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 72,
-      "url": "https://himalayas.app/companies/unity/jobs/payroll-accountant?utm_source=api",
-      "skills": [
-        "Excel",
-        "SAP",
-        "Accounting",
-        "Financial reporting",
-        "Payroll",
-        "QuickBooks"
-      ],
-      "summary": "The opportunity We are seeking a detail-oriented and experienced Payroll Accountant to join our finance team. The ideal candidate will be responsible for managing the accounting and financial aspects of payroll, including ensuring accurate payroll entries, reconciliationsThis role focuses on the accounting and financial reporting related to payroll rather than the actual processing of payroll. A strong understanding of payroll accounting, tax regulations, and financial systems is essential. What you’ll be doing Record and reconcile payroll transactions in the general ledger, ensuring accuracy and compliance with accounting standards. Prepare payroll-related journal entries, including salary expenses, payroll taxes, benefits, and other deduc",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
     },
     {
       "id": "him:https://himalayas.app/companies/mercor/jobs/finance-expert-investment-specialist",
@@ -735,6 +709,32 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/unity/jobs/payroll-accountant",
+      "title": "Payroll Accountant",
+      "company": "Unity",
+      "location": "Remote · India eligible",
+      "date": "2026-11-29",
+      "type": "Accounting / AP-AR",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 66,
+      "url": "https://himalayas.app/companies/unity/jobs/payroll-accountant?utm_source=api",
+      "skills": [
+        "Excel",
+        "SAP",
+        "Accounting",
+        "Financial reporting",
+        "Payroll",
+        "QuickBooks"
+      ],
+      "summary": "The opportunity We are seeking a detail-oriented and experienced Payroll Accountant to join our finance team. The ideal candidate will be responsible for managing the accounting and financial aspects of payroll, including ensuring accurate payroll entries, reconciliationsThis role focuses on the accounting and financial reporting related to payroll rather than the actual processing of payroll. A strong understanding of payroll accounting, tax regulations, and financial systems is essential. What you’ll be doing Record and reconcile payroll transactions in the general ledger, ensuring accuracy and compliance with accounting standards. Prepare payroll-related journal entries, including salary expenses, payroll taxes, benefits, and other deduc",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "gh:stripe:8364868",
       "title": "Finance and Strategy Data Analyst",
       "company": "stripe",
@@ -999,6 +999,28 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/financial-analyst-fully-remote-upto-70-hr",
+      "title": "Financial Analyst - Fully Remote | Upto $70/hr",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-06",
+      "type": "Finance Analyst / FP&A",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/mercor/jobs/financial-analyst-fully-remote-upto-70-hr?utm_source=api",
+      "skills": [
+        "Excel",
+        "IFRS"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Non-Investment Finance Expert (CL Funnel) Type: Contract Compensation: $70/hour Location: Remote Role Responsibilities Build and review deliverables such as PnL and mark-to-market reconciliations , vendor payment reconciliations, and integrated 3-statement models. Evaluate AI-generated attempts against professional standards in complex, document-heavy finance scenarios. Reason from primary sources like term sheets and trial balances to identify material information. Write clear, CFO/partne",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "him:https://himalayas.app/companies/strada/jobs/oracle-payroll-delivery-specialist",
       "title": "Oracle Payroll Delivery Specialist",
       "company": "Strada",
@@ -1247,12 +1269,12 @@
     {
       "source": "Himalayas/finance/p1",
       "status": "ok",
-      "matches": 2
+      "matches": 3
     },
     {
       "source": "Himalayas/finance/p2",
       "status": "ok",
-      "matches": 8
+      "matches": 7
     },
     {
       "source": "Himalayas/finance/p3",
@@ -1267,7 +1289,7 @@
     {
       "source": "Himalayas/accounting/p2",
       "status": "ok",
-      "matches": 7
+      "matches": 8
     },
     {
       "source": "Himalayas/accounting/p3",
@@ -1277,12 +1299,12 @@
     {
       "source": "Himalayas/accounts payable/p1",
       "status": "ok",
-      "matches": 7
+      "matches": 6
     },
     {
       "source": "Himalayas/accounts payable/p2",
       "status": "ok",
-      "matches": 4
+      "matches": 5
     },
     {
       "source": "Himalayas/accounts payable/p3",
@@ -1292,7 +1314,7 @@
     {
       "source": "Himalayas/financial analyst/p1",
       "status": "ok",
-      "matches": 7
+      "matches": 8
     },
     {
       "source": "Himalayas/financial analyst/p2",
