@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T03:36:06.790146+00:00",
+  "updated_at": "2026-12-08T15:36:59.248931+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 50,
+  "total": 48,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
@@ -999,28 +999,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/strada/jobs/oracle-payroll-delivery-specialist",
-      "title": "Oracle Payroll Delivery Specialist",
-      "company": "Strada",
-      "location": "Remote · India eligible",
-      "date": "2026-12-06",
-      "type": "Finance Operations",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 54,
-      "url": "https://himalayas.app/companies/strada/jobs/oracle-payroll-delivery-specialist?utm_source=api",
-      "skills": [
-        "Excel",
-        "Payroll"
-      ],
-      "summary": "Join us on a journey of endless possibilities At Strada , possibility isn’t just a promise – it’s the foundation of everything we do. We believe in unlocking potential for every colleague, creating a journey of growth, discovery, and impact. With the support, resources, and opportunities we provide, you’ll build a fulfilling future – working on meaningful projects that span industries and regions, contributing to outcomes that matter. Strada is a people, payroll, and technology leader simplifying international workforce management. Operating in 180+ countries, we design and deliver people-first solutions powered by cloud-based technology – helping organizations grow and enabling workforces to perform at their best. Learn more at Main Respon",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/remolity/jobs/finance-operations-associate-finops",
       "title": "Finance Operations Associate (FinOps)",
       "company": "Remolity",
@@ -1066,33 +1044,6 @@
         "Payroll"
       ],
       "summary": "We’re looking for an Accounts Assistant to take full responsibility for all bank and Inter-company reconciliations within the AGS EMEA Group. You will be an ambitious individual with a desire to start your career in a high performing corporate finance department. Responsibilities: To complete weekly bank reconciliations for designated AGS EMEA entities in various currencies. To ensure all reconciling items are investigated fully and cleared before current month end or detailed explanation on why outstanding provided for month end reconciliation. With the help and assistance of Senior Accountants to continually try to improve processes and tighten controls. To take responsible to follow up on any open items either with various teams includin",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/new-law-business-model/jobs/accounting-finance-specialist",
-      "title": "Accounting & Finance Specialist",
-      "company": "New Law Business Model",
-      "location": "Remote · India eligible",
-      "date": "2026-11-20",
-      "type": "Finance Analyst / FP&A",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 48,
-      "url": "https://himalayas.app/companies/new-law-business-model/jobs/accounting-finance-specialist?utm_source=api",
-      "skills": [
-        "Accounting",
-        "Reconciliation",
-        "Forecasting",
-        "Accounts payable",
-        "Audit",
-        "Payroll",
-        "QuickBooks"
-      ],
-      "summary": "Note: We are exclusively hiring for this role in the Philippines or India through our Employer of Record, Rippling. We are not vetting U.S. applicants at this time. You will receive full local statutory benefits compliant with your country of residence. Keep the Numbers Behind a Growing Ecosystem Accurate, On Time and Running Smoothly Do you love clean books, a closed reconciliation, and a process that runs the same way every time? At New Law Business Model (NLBM), we help people make informed legal and financial decisions through education, advisory services, and technology. Our businesses include Eyes Wide Open Collective, the Personal Family Lawyer network, LIFTed Advisors, and Whole Truth Media. We’re growing, and we’re building our Fin",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -1308,7 +1259,7 @@
     {
       "source": "Himalayas/accounts payable/p2",
       "status": "ok",
-      "matches": 5
+      "matches": 4
     },
     {
       "source": "Himalayas/accounts payable/p3",
@@ -1328,7 +1279,7 @@
     {
       "source": "Himalayas/financial analyst/p3",
       "status": "ok",
-      "matches": 2
+      "matches": 3
     },
     {
       "source": "Himalayas/audit/p1",
@@ -1343,12 +1294,12 @@
     {
       "source": "Himalayas/audit/p3",
       "status": "ok",
-      "matches": 4
+      "matches": 3
     },
     {
       "source": "Himalayas/bookkeeper/p1",
       "status": "ok",
-      "matches": 8
+      "matches": 7
     },
     {
       "source": "Himalayas/bookkeeper/p2",
@@ -1363,17 +1314,17 @@
     {
       "source": "Himalayas/tax/p1",
       "status": "ok",
-      "matches": 8
+      "matches": 10
     },
     {
       "source": "Himalayas/tax/p2",
       "status": "ok",
-      "matches": 3
+      "matches": 1
     },
     {
       "source": "Himalayas/tax/p3",
       "status": "ok",
-      "matches": 3
+      "matches": 4
     },
     {
       "source": "Remotive/global",
