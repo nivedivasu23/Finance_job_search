@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T01:54:32.683747+00:00",
+  "updated_at": "2026-12-09T14:59:13.558238+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 48,
+  "total": 49,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
@@ -131,6 +131,25 @@
         "Accounting"
       ],
       "summary": "Role Overview We are looking for Finance Experts with strong domain knowledge and analytical skills to collaborate with our researchers in improving the performance of AI models. This is a unique opportunity to apply your finance expertise across areas such as corporate finance, investment banking, accounting, FP&A, private equity, and consulting, while contributing to the advancement of AI systems. No prior AI experience is required. What does day-to-day look like? Evaluate model outputs in finance-related tasks and identify gaps where models do not perform well. Develop rubrics and structured assessments for specialized areas (e.g., deal analysis, M&A assessments, investment scenarios). Collaborate with AI researchers and fellow finance e",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/finance-specialist-ai-trainer",
+      "title": "Finance Specialist - AI Trainer",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-09",
+      "type": "Finance Analyst / FP&A",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 72,
+      "url": "https://himalayas.app/companies/mercor/jobs/finance-specialist-ai-trainer?utm_source=api",
+      "skills": [],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Korean Finance Professional Type: Contract Compensation: $80/hour Location: Remote Duration: Minimum four weeks Commitment: 10+ hours/week Role Responsibilities Evaluate financial models and strategies to enhance AI model training in the finance domain. Review and analyze complex financial data to ensure accuracy and alignment with industry standards. Provide structured feedback to AI research teams to improve training data quality and performance. Collaborate with subject matter experts t",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -565,25 +584,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/finance-professional-ai-trainer",
-      "title": "Finance Professional - AI Trainer",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-01",
-      "type": "Finance Analyst / FP&A",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/mercor/jobs/finance-professional-ai-trainer?utm_source=api",
-      "skills": [],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Portuguese / Brazilian Finance Professional Type: Contract Compensation: $80/hour Location: Remote Duration: Minimum four weeks Commitment: 10+ hours/week Role Responsibilities Evaluate financial models and strategies in hedge funds, private equity, and venture capital. Review and provide insights on investment banking and corporate finance projects. Collaborate with AI research teams to enhance financial data analysis. Work independently and asynchronously to meet deadlines and improve fi",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-expert-cpa-required",
       "title": "Accounting Expert - CPA Required",
       "company": "Mercor",
@@ -624,6 +624,25 @@
         "IFRS"
       ],
       "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Accounting Expert Type: Contract Compensation: $85/hour Location: Remote Commitment: 10–20 hours/week Role Responsibilities Evaluate and compare AI-generated responses to accounting prompts to determine the superior output. Analyze model reasoning and thought processes using provided input files to inform judgments. Clearly explain output superiority, citing correctness, standards compliance ( GAAP/IFRS ), and reasoning quality. Provide written feedback to the research team to improve mode",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/finance-professional-ai-trainer",
+      "title": "Finance Professional - AI Trainer",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Finance Analyst / FP&A",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 66,
+      "url": "https://himalayas.app/companies/mercor/jobs/finance-professional-ai-trainer?utm_source=api",
+      "skills": [],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Portuguese / Brazilian Finance Professional Type: Contract Compensation: $80/hour Location: Remote Duration: Minimum four weeks Commitment: 10+ hours/week Role Responsibilities Evaluate financial models and strategies in hedge funds, private equity, and venture capital. Review and provide insights on investment banking and corporate finance projects. Collaborate with AI research teams to enhance financial data analysis. Work independently and asynchronously to meet deadlines and improve fi",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -1073,12 +1092,12 @@
       "match_group": "Possible matches"
     }
   ],
-  "sources_checked": 47,
+  "sources_checked": 46,
   "source_summary": {
-    "configured": 53,
-    "successful": 47,
+    "configured": 52,
+    "successful": 46,
     "failed": 6,
-    "with_matches": 21
+    "with_matches": 20
   },
   "sources": [
     {
@@ -1225,17 +1244,17 @@
     {
       "source": "Himalayas/finance/p1",
       "status": "ok",
-      "matches": 4
+      "matches": 5
     },
     {
       "source": "Himalayas/finance/p2",
       "status": "ok",
-      "matches": 3
+      "matches": 0
     },
     {
       "source": "Himalayas/finance/p3",
       "status": "ok",
-      "matches": 9
+      "matches": 11
     },
     {
       "source": "Himalayas/accounting/p1",
@@ -1255,12 +1274,12 @@
     {
       "source": "Himalayas/accounts payable/p1",
       "status": "ok",
-      "matches": 7
+      "matches": 6
     },
     {
       "source": "Himalayas/accounts payable/p2",
       "status": "ok",
-      "matches": 4
+      "matches": 5
     },
     {
       "source": "Himalayas/accounts payable/p3",
@@ -1275,7 +1294,7 @@
     {
       "source": "Himalayas/financial analyst/p2",
       "status": "ok",
-      "matches": 7
+      "matches": 8
     },
     {
       "source": "Himalayas/financial analyst/p3",
@@ -1308,11 +1327,6 @@
       "matches": 0
     },
     {
-      "source": "Himalayas/bookkeeper/p3",
-      "status": "ok",
-      "matches": 0
-    },
-    {
       "source": "Himalayas/tax/p1",
       "status": "ok",
       "matches": 9
@@ -1320,12 +1334,12 @@
     {
       "source": "Himalayas/tax/p2",
       "status": "ok",
-      "matches": 2
+      "matches": 3
     },
     {
       "source": "Himalayas/tax/p3",
       "status": "ok",
-      "matches": 4
+      "matches": 3
     },
     {
       "source": "Remotive/global",
