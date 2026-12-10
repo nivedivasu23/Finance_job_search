@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T05:46:20.538249+00:00",
+  "updated_at": "2026-12-10T22:58:26.385982+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 50,
   "jobs": [
@@ -46,27 +46,6 @@
         "Accounting"
       ],
       "summary": "Role Overview We are looking for Finance Experts with strong domain knowledge and analytical skills to collaborate with our researchers in improving the performance of AI models. This is a unique opportunity to apply your finance expertise across areas such as corporate finance, investment banking, accounting, FP&A, private equity, and consulting, while contributing to the advancement of AI systems. No prior AI experience is required. What does day-to-day look like? Evaluate model outputs in finance-related tasks and identify gaps where models do not perform well. Develop rubrics and structured assessments for specialized areas (e.g., deal analysis, M&A assessments, investment scenarios). Collaborate with AI researchers and fellow finance e",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/akamai-technologies/jobs/associate-business-systems-analyst-finance-systems",
-      "title": "Associate Business Systems Analyst - Finance systems",
-      "company": "Akamai Technologies",
-      "location": "Remote · India eligible",
-      "date": "2026-12-09",
-      "type": "Finance Analyst / FP&A",
-      "level": "0–2 years",
-      "experience": "Minimum 1 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 72,
-      "url": "https://himalayas.app/companies/akamai-technologies/jobs/associate-business-systems-analyst-finance-systems?utm_source=api",
-      "skills": [
-        "ERP"
-      ],
-      "summary": "Would you like to influence the way Akamai's business is operating using data driven decisions? Do you thrive on creating innovative solutions to solve problems? Join our dynamic Enterprise Applications team Our Data Intelligence Services team enables Akamai teams to deliver excellent support for all our Business Stakeholders across Data Analytics & Reporting, Billing and Invoicing and more. Operating globally, the team collaborates across departments to optimize and automate workflows. Partner with the best As an Associate Business Systems Analyst, you'll work in a global environment and contribute to Data Intelligence Services. You will own the responsibilities of business analysis end to end. You'll come up with innovative solutions for ",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -459,6 +438,25 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/japanese-finance-expert-analyst",
+      "title": "Japanese Finance Expert - Analyst",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Finance Analyst / FP&A",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 66,
+      "url": "https://himalayas.app/companies/mercor/jobs/japanese-finance-expert-analyst?utm_source=api",
+      "skills": [],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Japanese Finance Professional Type: Contract Compensation: $80/hour Location: Remote Duration: Minimum four weeks Commitment: 10+ hours/week Role Responsibilities Evaluate financial models and strategies in hedge fund , private equity , and investment banking sectors. Review and improve AI-generated financial content for accuracy and depth. Provide structured feedback to enhance AI model outputs in corporate finance and venture capital . Collaborate with AI research teams to ensure high-qu",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-expert-cpa-required",
       "title": "Accounting Expert - CPA Required",
       "company": "Mercor",
@@ -499,25 +497,6 @@
         "IFRS"
       ],
       "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Accounting Expert Type: Contract Compensation: $85/hour Location: Remote Commitment: 10–20 hours/week Role Responsibilities Evaluate and compare AI-generated responses to accounting prompts to determine the superior output. Analyze model reasoning and thought processes using provided input files to inform judgments. Clearly explain output superiority, citing correctness, standards compliance ( GAAP/IFRS ), and reasoning quality. Provide written feedback to the research team to improve mode",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/japanese-finance-expert-analyst",
-      "title": "Japanese Finance Expert - Analyst",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-01",
-      "type": "Finance Analyst / FP&A",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/mercor/jobs/japanese-finance-expert-analyst?utm_source=api",
-      "skills": [],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Japanese Finance Professional Type: Contract Compensation: $80/hour Location: Remote Duration: Minimum four weeks Commitment: 10+ hours/week Role Responsibilities Evaluate financial models and strategies in hedge fund , private equity , and investment banking sectors. Review and improve AI-generated financial content for accuracy and depth. Provide structured feedback to enhance AI model outputs in corporate finance and venture capital . Collaborate with AI research teams to ensure high-qu",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -709,6 +688,25 @@
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "ashby:airwallex:75e41d12-4ede-4da2-9c75-40fe7712b006",
+      "title": "Account Executive, AMER Region",
+      "company": "airwallex",
+      "location": "IN - Bangalore",
+      "date": "2026-12-10",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 64,
+      "url": "https://jobs.ashbyhq.com/airwallex/75e41d12-4ede-4da2-9c75-40fe7712b006",
+      "skills": [],
+      "summary": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own. We started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific. We're co-headquartered in San Francisco and Singapore, with more than 2,700 people across 27 offices. We hire builders wit",
+      "source": "Ashby",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Bengaluru",
       "match_group": "Possible matches"
     },
     {
@@ -1118,7 +1116,7 @@
     "configured": 53,
     "successful": 47,
     "failed": 6,
-    "with_matches": 21
+    "with_matches": 22
   },
   "sources": [
     {
@@ -1250,7 +1248,7 @@
     {
       "source": "ashby/airwallex",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     },
     {
       "source": "ashby/posthog",
@@ -1265,7 +1263,7 @@
     {
       "source": "Himalayas/finance/p1",
       "status": "ok",
-      "matches": 5
+      "matches": 4
     },
     {
       "source": "Himalayas/finance/p2",
@@ -1275,7 +1273,7 @@
     {
       "source": "Himalayas/finance/p3",
       "status": "ok",
-      "matches": 10
+      "matches": 11
     },
     {
       "source": "Himalayas/accounting/p1",
@@ -1295,12 +1293,12 @@
     {
       "source": "Himalayas/accounts payable/p1",
       "status": "ok",
-      "matches": 7
+      "matches": 6
     },
     {
       "source": "Himalayas/accounts payable/p2",
       "status": "ok",
-      "matches": 4
+      "matches": 5
     },
     {
       "source": "Himalayas/accounts payable/p3",
@@ -1310,7 +1308,7 @@
     {
       "source": "Himalayas/financial analyst/p1",
       "status": "ok",
-      "matches": 10
+      "matches": 9
     },
     {
       "source": "Himalayas/financial analyst/p2",
