@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:00:08.633243+00:00",
+  "updated_at": "2026-12-16T18:03:14.814409+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 45,
   "jobs": [
@@ -65,29 +65,6 @@
         "Accounting"
       ],
       "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Danish Finance Type: Contract Compensation: $39–$47/hour Location: Remote Role Responsibilities Write original multiple-choice questions on Danish accounting, auditing, and tax for an AI evaluation dataset . Draft exam-style questions from your own professional expertise, each with ten answer options and a worked solution. Work independently and asynchronously with flexible hours to meet deadlines while enhancing AI model performance . Qualifications Must-Have Master's or ",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/financial-analyst-fully-remote-up-to-85-hr",
-      "title": "Financial Analyst - Fully Remote | Up to $85/hr",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-15",
-      "type": "Finance Analyst / FP&A",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 72,
-      "url": "https://himalayas.app/companies/mercor/jobs/financial-analyst-fully-remote-up-to-85-hr?utm_source=api",
-      "skills": [
-        "Accounting",
-        "Audit",
-        "IFRS"
-      ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Accounting Expert Type: Contract Compensation: $85/hour Location: Remote Commitment: 10–20 hours/week Role Responsibilities Evaluate and compare AI-generated responses to accounting prompts to determine the superior output. Analyze model reasoning and thought processes using provided input files to inform judgments. Clearly explain output superiority, citing correctness, standards compliance ( GAAP/IFRS ), and reasoning quality. Provide written feedback to the research team to improve mode",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -696,6 +673,29 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/gusti-leder-gmbh/jobs/accounts-executive-remote",
+      "title": "Accounts Executive | Remote",
+      "company": "Gusti Leder GmbH",
+      "location": "Remote · India eligible",
+      "date": "2026-12-16",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/gusti-leder-gmbh/jobs/accounts-executive-remote?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Reconciliation"
+      ],
+      "summary": "📋 Accounts Executive (Remote) We are looking for a highly organized, detail-oriented, and dependable Accounts Executive to keep our incoming invoices, open item lists, bank reconciliations, and tax reporting workflows running smoothly. If you thrive on bringing structure to busy accounting inboxes, enjoy working with clean, accurate Excel spreadsheets, and take pride in persistently tracking down missing documents until every record balances, we want to hear from you. 🚀 What Matters Most to Us Accuracy, Structure & Follow-Through. We are looking for a methodical, proactive, and reliable teammate rather than a passive data-entry operator. In this role, you won't just file documents—you will keep open item lists (OPOS) up to date, chase missi",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "him:https://himalayas.app/companies/mm-enterprises/jobs/accounting-assistant",
       "title": "Accounting Assistant",
       "company": "MM Enterprises",
@@ -1153,7 +1153,7 @@
     {
       "source": "Himalayas/accounting/p1",
       "status": "ok",
-      "matches": 2
+      "matches": 3
     },
     {
       "source": "Himalayas/accounting/p2",
@@ -1168,17 +1168,17 @@
     {
       "source": "Himalayas/accounts payable/p1",
       "status": "ok",
-      "matches": 2
+      "matches": 3
     },
     {
       "source": "Himalayas/accounts payable/p2",
       "status": "ok",
-      "matches": 4
+      "matches": 3
     },
     {
       "source": "Himalayas/accounts payable/p3",
       "status": "ok",
-      "matches": 4
+      "matches": 5
     },
     {
       "source": "Himalayas/financial analyst/p1",
@@ -1203,7 +1203,7 @@
     {
       "source": "Himalayas/audit/p2",
       "status": "ok",
-      "matches": 5
+      "matches": 4
     },
     {
       "source": "Himalayas/audit/p3",
@@ -1223,17 +1223,17 @@
     {
       "source": "Himalayas/tax/p1",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Himalayas/tax/p2",
       "status": "ok",
-      "matches": 6
+      "matches": 4
     },
     {
       "source": "Himalayas/tax/p3",
       "status": "ok",
-      "matches": 7
+      "matches": 8
     },
     {
       "source": "Remotive/global",
