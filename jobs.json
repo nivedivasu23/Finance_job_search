@@ -1,54 +1,8 @@
 {
-  "updated_at": "2026-12-16T18:03:14.814409+00:00",
+  "updated_at": "2026-12-17T00:15:56.293825+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 45,
+  "total": 44,
   "jobs": [
-    {
-      "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
-      "title": "Finance Intern - Remote",
-      "company": "Sprinto",
-      "location": "Remote · India eligible",
-      "date": "2026-11-21",
-      "type": "Internship / Trainee",
-      "level": "Fresher / Intern",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": true,
-      "fit_score": 86,
-      "url": "https://himalayas.app/companies/sprinto/jobs/finance-intern-remote?utm_source=api",
-      "skills": [
-        "Accounting",
-        "Forecasting",
-        "Budgeting",
-        "Accounts payable",
-        "Accounts receivable",
-        "Audit",
-        "QuickBooks"
-      ],
-      "summary": "Sprinto is an Autonomous Trust Platform that centralizes trust requirements across security frameworks, vendors, and customers. Sprinto autonomously executes tasks needed to maintain trust across compliance, audits, risk management, vendor risk, privacy, and AI governance, enabling organizations to maintain a strong, reliable trust posture without draining operational bandwidth and resources on repetitive tasks. Backed by top-tier investors such as Accel, Elevation, and Blume Ventures, we’ve raised $31.8M in funding to fuel our mission. Trusted by over 4,000 organizations across 75 countries , Sprinto helps organizations stay audit-ready, manage real-time risks, and scale fearlessly. With 300+ native integrations and AI-driven automation, S",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Best matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/finance-specialist-ai-trainer",
-      "title": "Finance Specialist - AI Trainer",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-09",
-      "type": "Finance Analyst / FP&A",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 72,
-      "url": "https://himalayas.app/companies/mercor/jobs/finance-specialist-ai-trainer?utm_source=api",
-      "skills": [],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Korean Finance Professional Type: Contract Compensation: $80/hour Location: Remote Duration: Minimum four weeks Commitment: 10+ hours/week Role Responsibilities Evaluate financial models and strategies to enhance AI model training in the finance domain. Review and analyze complex financial data to ensure accuracy and alignment with industry standards. Provide structured feedback to AI research teams to improve training data quality and performance. Collaborate with subject matter experts t",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
     {
       "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-47-hr",
       "title": "Accounting Specialist - Fully Remote | Upto $47/hr",
@@ -548,6 +502,25 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/finance-specialist-ai-trainer",
+      "title": "Finance Specialist - AI Trainer",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-09",
+      "type": "Finance Analyst / FP&A",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 66,
+      "url": "https://himalayas.app/companies/mercor/jobs/finance-specialist-ai-trainer?utm_source=api",
+      "skills": [],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Korean Finance Professional Type: Contract Compensation: $80/hour Location: Remote Duration: Minimum four weeks Commitment: 10+ hours/week Role Responsibilities Evaluate financial models and strategies to enhance AI model training in the finance domain. Review and analyze complex financial data to ensure accuracy and alignment with industry standards. Provide structured feedback to AI research teams to improve training data quality and performance. Collaborate with subject matter experts t",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "ashby:airwallex:75e41d12-4ede-4da2-9c75-40fe7712b006",
       "title": "Account Executive, AMER Region",
       "company": "airwallex",
@@ -991,7 +964,7 @@
     "configured": 52,
     "successful": 46,
     "failed": 6,
-    "with_matches": 21
+    "with_matches": 20
   },
   "sources": [
     {
@@ -1143,7 +1116,7 @@
     {
       "source": "Himalayas/finance/p2",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     },
     {
       "source": "Himalayas/finance/p3",
@@ -1168,7 +1141,7 @@
     {
       "source": "Himalayas/accounts payable/p1",
       "status": "ok",
-      "matches": 3
+      "matches": 2
     },
     {
       "source": "Himalayas/accounts payable/p2",
@@ -1203,12 +1176,12 @@
     {
       "source": "Himalayas/audit/p2",
       "status": "ok",
-      "matches": 4
+      "matches": 3
     },
     {
       "source": "Himalayas/audit/p3",
       "status": "ok",
-      "matches": 8
+      "matches": 9
     },
     {
       "source": "Himalayas/bookkeeper/p1",
@@ -1228,7 +1201,7 @@
     {
       "source": "Himalayas/tax/p2",
       "status": "ok",
-      "matches": 4
+      "matches": 3
     },
     {
       "source": "Himalayas/tax/p3",
