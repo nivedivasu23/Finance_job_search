@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-17T22:51:36.081226+00:00",
+  "updated_at": "2026-12-18T02:27:05.130453+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 44,
+  "total": 45,
   "jobs": [
+    {
+      "id": "him:https://himalayas.app/companies/saks-off-5th/jobs/trainee-general-accounting",
+      "title": "Trainee - General Accounting",
+      "company": "Saks OFF 5TH",
+      "location": "Remote · India eligible",
+      "date": "2026-12-18",
+      "type": "Internship / Trainee",
+      "level": "Fresher / Intern",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": true,
+      "fit_score": 92,
+      "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-general-accounting?utm_source=api",
+      "skills": [],
+      "summary": "Saks OFF 5TH is the premier luxury off-price destination. In its more than 100 stores in the U.S. and Canada, and online, at SaksOFF5TH.com, the company provides the best names in fashion at an incredible value through its merchandise authority, unparalleled brand access and seamless connection between ecommerce and stores. What This Position Is All About: Your Life and Career at Saks OFF 5TH : Be part of an empowered, innovative team; work with an adventurous spirit and a customer-centric mindset; play a critical role in making decisions that will position us to win Exposure to rewarding career advancement opportunities across different functions within our corporate offices, retail stores, photo studios, and distribution centers A culture",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Best matches"
+    },
     {
       "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
       "title": "Finance Intern - Remote",
@@ -526,25 +545,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "ashby:airwallex:75e41d12-4ede-4da2-9c75-40fe7712b006",
-      "title": "Account Executive, AMER Region",
-      "company": "airwallex",
-      "location": "IN - Bangalore",
-      "date": "2026-12-10",
-      "type": "Accounting / AP-AR",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 64,
-      "url": "https://jobs.ashbyhq.com/airwallex/75e41d12-4ede-4da2-9c75-40fe7712b006",
-      "skills": [],
-      "summary": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own. We started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific. We're co-headquartered in San Francisco and Singapore, with more than 2,700 people across 27 offices. We hire builders wit",
-      "source": "Ashby",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Bengaluru",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "lever:cred:3872db15-6c0d-4711-ad76-85bf935ded1f",
       "title": "business analyst – business finance, strategy, and ir",
       "company": "cred",
@@ -624,6 +624,25 @@
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "ashby:airwallex:75e41d12-4ede-4da2-9c75-40fe7712b006",
+      "title": "Account Executive, AMER Region",
+      "company": "airwallex",
+      "location": "IN - Bangalore",
+      "date": "2026-12-10",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 58,
+      "url": "https://jobs.ashbyhq.com/airwallex/75e41d12-4ede-4da2-9c75-40fe7712b006",
+      "skills": [],
+      "summary": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own. We started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific. We're co-headquartered in San Francisco and Singapore, with more than 2,700 people across 27 offices. We hire builders wit",
+      "source": "Ashby",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Bengaluru",
       "match_group": "Possible matches"
     },
     {
@@ -969,7 +988,7 @@
     "configured": 52,
     "successful": 46,
     "failed": 6,
-    "with_matches": 20
+    "with_matches": 21
   },
   "sources": [
     {
@@ -1121,7 +1140,7 @@
     {
       "source": "Himalayas/finance/p2",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     },
     {
       "source": "Himalayas/finance/p3",
@@ -1136,7 +1155,7 @@
     {
       "source": "Himalayas/accounting/p2",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Himalayas/accounting/p3",
@@ -1206,12 +1225,12 @@
     {
       "source": "Himalayas/tax/p2",
       "status": "ok",
-      "matches": 4
+      "matches": 3
     },
     {
       "source": "Himalayas/tax/p3",
       "status": "ok",
-      "matches": 8
+      "matches": 9
     },
     {
       "source": "Remotive/global",
