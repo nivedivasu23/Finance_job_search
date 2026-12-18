@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:27:05.130453+00:00",
+  "updated_at": "2026-12-18T09:46:26.073693+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 45,
   "jobs": [
@@ -1140,12 +1140,12 @@
     {
       "source": "Himalayas/finance/p2",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Himalayas/finance/p3",
       "status": "ok",
-      "matches": 3
+      "matches": 2
     },
     {
       "source": "Himalayas/accounting/p1",
@@ -1205,7 +1205,7 @@
     {
       "source": "Himalayas/audit/p3",
       "status": "ok",
-      "matches": 9
+      "matches": 8
     },
     {
       "source": "Himalayas/bookkeeper/p1",
@@ -1225,12 +1225,12 @@
     {
       "source": "Himalayas/tax/p2",
       "status": "ok",
-      "matches": 3
+      "matches": 4
     },
     {
       "source": "Himalayas/tax/p3",
       "status": "ok",
-      "matches": 9
+      "matches": 8
     },
     {
       "source": "Remotive/global",
