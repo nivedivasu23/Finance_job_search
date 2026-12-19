@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T21:12:11.000544+00:00",
+  "updated_at": "2026-12-19T00:37:21.530415+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 44,
+  "total": 45,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/saks-off-5th/jobs/trainee-general-accounting",
@@ -526,25 +526,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "lever:cred:3872db15-6c0d-4711-ad76-85bf935ded1f",
-      "title": "business analyst – business finance, strategy, and ir",
-      "company": "cred",
-      "location": "bengaluru",
-      "date": "2026-12-11",
-      "type": "Finance Analyst / FP&A",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 64,
-      "url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
-      "skills": [],
-      "summary": "what is CRED? CRED is an exclusive community for india’s most trustworthy and creditworthy individuals, where the members are rewarded for good financial behavior. CRED was born out of a need to bring back the focus on a long lost virtue, one of trust, the idea being to create a community centered around this virtue. a community that constantly strives to become more virtuous in this regard till they finally scale their behavior to create a utopia where being trustworthy is the norm and not the exception. to build a community like this requires a community of its own; a community special in its own way, working towards making this vision come true. here’s a thought experiment: what do you get when you put a group of incredibly passionate an",
-      "source": "Lever",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Bengaluru",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/operationsarmy/jobs/accounting-contract-processor-delhi-remote",
       "title": "Accounting Contract Processor (Delhi | Remote)",
       "company": "OperationsArmy",
@@ -627,6 +608,25 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "lever:cred:3872db15-6c0d-4711-ad76-85bf935ded1f",
+      "title": "business analyst – business finance, strategy, and ir",
+      "company": "cred",
+      "location": "bengaluru",
+      "date": "2026-12-11",
+      "type": "Finance Analyst / FP&A",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 58,
+      "url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
+      "skills": [],
+      "summary": "what is CRED? CRED is an exclusive community for india’s most trustworthy and creditworthy individuals, where the members are rewarded for good financial behavior. CRED was born out of a need to bring back the focus on a long lost virtue, one of trust, the idea being to create a community centered around this virtue. a community that constantly strives to become more virtuous in this regard till they finally scale their behavior to create a utopia where being trustworthy is the norm and not the exception. to build a community like this requires a community of its own; a community special in its own way, working towards making this vision come true. here’s a thought experiment: what do you get when you put a group of incredibly passionate an",
+      "source": "Lever",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Bengaluru",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "him:https://himalayas.app/companies/danaher/jobs/it-sap-finance-specialist-erp-fi-co",
       "title": "IT SAP Finance Specialist, ERP (FI/CO)",
       "company": "Danaher",
@@ -668,6 +668,33 @@
         "Reconciliation"
       ],
       "summary": "📋 Accounts Executive (Remote) We are looking for a highly organized, detail-oriented, and dependable Accounts Executive to keep our incoming invoices, open item lists, bank reconciliations, and tax reporting workflows running smoothly. If you thrive on bringing structure to busy accounting inboxes, enjoy working with clean, accurate Excel spreadsheets, and take pride in persistently tracking down missing documents until every record balances, we want to hear from you. 🚀 What Matters Most to Us Accuracy, Structure & Follow-Through. We are looking for a methodical, proactive, and reliable teammate rather than a passive data-entry operator. In this role, you won't just file documents—you will keep open item lists (OPOS) up to date, chase missi",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/business-financial-group/jobs/accounts-assistant",
+      "title": "Accounts Assistant",
+      "company": "Business Financial Group",
+      "location": "Remote · India eligible",
+      "date": "2026-12-18",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/business-financial-group/jobs/accounts-assistant?utm_source=api",
+      "skills": [
+        "Excel",
+        "GST",
+        "TDS",
+        "Accounting",
+        "Reconciliation",
+        "Accounts payable",
+        "Payroll"
+      ],
+      "summary": "This is a remote position. Accounts Assistant – Finance & Accounts Location: Remote, India Employment Type: Full-time Department: Finance & Accounts Reports To: Finance Manager About the Company Business Financial Group (BFG) is a US-based CPA firm providing accounting, taxation, payroll, and advisory services. BFG Global Services Private Limited is its sister company in India, supporting students pursuing US taxation education. Job Overview We are looking for a detail-oriented Accounts Assistant to support the Finance Manager in managing the day-to-day accounting operations of both companies. The role involves bookkeeping, bank reconciliation, accounts payable and receivable, expense processing, payroll support, and statutory compliance. T",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -1116,12 +1143,12 @@
     {
       "source": "Himalayas/finance/p1",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Himalayas/finance/p2",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "source": "Himalayas/finance/p3",
@@ -1131,7 +1158,7 @@
     {
       "source": "Himalayas/accounting/p1",
       "status": "ok",
-      "matches": 2
+      "matches": 3
     },
     {
       "source": "Himalayas/accounting/p2",
@@ -1146,7 +1173,7 @@
     {
       "source": "Himalayas/accounts payable/p1",
       "status": "ok",
-      "matches": 2
+      "matches": 3
     },
     {
       "source": "Himalayas/accounts payable/p2",
