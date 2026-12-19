@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T18:31:05.534408+00:00",
+  "updated_at": "2026-12-19T22:15:19.337718+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 41,
+  "total": 40,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
@@ -335,27 +335,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-29-hr",
-      "title": "Accounting Specialist - Fully Remote | Upto $29/hr",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-01",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-29-hr?utm_source=api",
-      "skills": [
-        "Accounting"
-      ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Arabic Finance Type: Contract Compensation: $24–$30/hour Location: Remote Role Responsibilities Write original multiple-choice questions on accounting , auditing , and tax in Arabic for an AI evaluation dataset . Draft exam-style questions from professional expertise, each with ten answer options and a worked solution. Work independently with flexible hours to meet deadlines and improve AI model performance . Qualifications Must-Have Master's or higher in finance , account",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/mercor/jobs/finance-expert-hedge-fund-specialist",
       "title": "Finance Expert - Hedge Fund Specialist",
       "company": "Mercor",
@@ -652,6 +631,33 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/volga-partners/jobs/bengali-language-tax-accounting-auditing-specialist-sme-ai-evaluator",
+      "title": "Bengali Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+      "company": "Volga Partners",
+      "location": "Remote · India eligible",
+      "date": "2026-12-19",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/volga-partners/jobs/bengali-language-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Reconciliation",
+        "Financial reporting",
+        "Audit",
+        "ERP",
+        "Financial statements"
+      ],
+      "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "him:https://himalayas.app/companies/mm-enterprises/jobs/accounting-assistant",
       "title": "Accounting Assistant",
       "company": "MM Enterprises",
@@ -874,29 +880,6 @@
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
       "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/ebay-inc/jobs/sap-finance-analyst",
-      "title": "SAP Finance Analyst",
-      "company": "eBay Inc.",
-      "location": "Remote · India eligible",
-      "date": "2026-12-05",
-      "type": "Finance Analyst / FP&A",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 48,
-      "url": "https://himalayas.app/companies/ebay-inc/jobs/sap-finance-analyst?utm_source=api",
-      "skills": [
-        "SAP",
-        "Accounting",
-        "Payroll"
-      ],
-      "summary": "At eBay, we're more than a global ecommerce leader — we’re changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. We’re committed to pushing boundaries and leaving our mark as we reinvent the future of ecommerce for enthusiasts. Our customers are our compass, authenticity thrives, bold ideas are welcome, and everyone can bring their unique selves to work — every day. We're in this together, sustaining the future of our customers, our company, and our planet. Join a team of passionate thinkers, innovators, and dreamers — and help us connect people and build communities to create economic opportunity for all. About the team and the role: Business systems solu",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
     }
   ],
   "sources_checked": 46,
@@ -1056,22 +1039,22 @@
     {
       "source": "Himalayas/finance/p2",
       "status": "ok",
-      "matches": 2
+      "matches": 0
     },
     {
       "source": "Himalayas/finance/p3",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Himalayas/accounting/p1",
       "status": "ok",
-      "matches": 3
+      "matches": 4
     },
     {
       "source": "Himalayas/accounting/p2",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "source": "Himalayas/accounting/p3",
@@ -1096,7 +1079,7 @@
     {
       "source": "Himalayas/financial analyst/p1",
       "status": "ok",
-      "matches": 3
+      "matches": 2
     },
     {
       "source": "Himalayas/financial analyst/p2",
@@ -1111,7 +1094,7 @@
     {
       "source": "Himalayas/audit/p1",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     },
     {
       "source": "Himalayas/audit/p2",
@@ -1121,7 +1104,7 @@
     {
       "source": "Himalayas/audit/p3",
       "status": "ok",
-      "matches": 8
+      "matches": 7
     },
     {
       "source": "Himalayas/bookkeeper/p1",
@@ -1141,12 +1124,12 @@
     {
       "source": "Himalayas/tax/p2",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Himalayas/tax/p3",
       "status": "ok",
-      "matches": 11
+      "matches": 10
     },
     {
       "source": "Remotive/global",
