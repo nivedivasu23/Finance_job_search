@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T22:15:19.337718+00:00",
+  "updated_at": "2026-12-20T01:08:28.692541+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 40,
+  "total": 39,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
@@ -52,6 +52,35 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/growthax/jobs/accountant",
+      "title": "Accountant",
+      "company": "GrowthAX",
+      "location": "Remote · India eligible",
+      "date": "2026-12-19",
+      "type": "Accounting / AP-AR",
+      "level": "0–2 years",
+      "experience": "Minimum 1 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 72,
+      "url": "https://himalayas.app/companies/growthax/jobs/accountant?utm_source=api",
+      "skills": [
+        "Excel",
+        "GST",
+        "TDS",
+        "Accounting",
+        "Reconciliation",
+        "Forecasting",
+        "Budgeting",
+        "Audit",
+        "Payroll"
+      ],
+      "summary": "This is a remote position. We are seeking a detail-oriented and proactive Accountant to manage our financial operations, ensure compliance with statutory requirements, and support the business in making data-driven financial decisions. This role will involve end-to-end accounting responsibilities with a focus on Zoho Books, taxation, payroll, and reconciliation, tailored to the needs of a manufacturing environment. Key Responsibilities Zoho Books Management – Maintain and update all financial records in Zoho Books, ensuring accuracy and timely reporting. Expense Management & Bookkeeping – Track, record, and classify expenses with complete supporting documentation. Payroll Management & Processing – Manage monthly payroll, including statutory",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "gh:groww:5000706101",
       "title": "Finance Content Creator",
       "company": "groww",
@@ -68,55 +97,6 @@
       "source": "Greenhouse",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Bengaluru",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/prescient-security/jobs/certified-public-accountant",
-      "title": "Certified Public Accountant",
-      "company": "Prescient Security",
-      "location": "Remote · India eligible",
-      "date": "2026-11-19",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/prescient-security/jobs/certified-public-accountant?utm_source=api",
-      "skills": [
-        "Accounting",
-        "Audit"
-      ],
-      "summary": "Engagement Manager – CPA SOC 2, Remote, India At Prescient Security , we are on a mission to simplify security and compliance. Our core values are: • Bring Order to Chaos Be Accountable & See it Through • 1000% With You • Support & Collaborate • Think Outside the Box Summary: Do you have a passion for cybersecurity and compliance, along with a sharp eye for detail? At Prescient Security , we are looking for CPAs who are driven to help organizations strengthen their control environments and successfully navigate SOC 2 compliance. Join our team and contribute to delivering high-quality assurance services to growing companies. Essential Duties and Responsibilities: Review SOC 2/ SOC 1 control testing results for completeness, accuracy and reli",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/sage/jobs/accounts-payable-executive-finance",
-      "title": "Accounts Payable Executive – Finance",
-      "company": "Sage",
-      "location": "Remote · India eligible",
-      "date": "2026-11-19",
-      "type": "Finance Analyst / FP&A",
-      "level": "0–2 years",
-      "experience": "Minimum 1 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/sage/jobs/accounts-payable-executive-finance?utm_source=api",
-      "skills": [
-        "Excel",
-        "Accounting",
-        "Reconciliation",
-        "Financial reporting",
-        "Accounts payable",
-        "IFRS",
-        "ERP"
-      ],
-      "summary": "The Accounts Payable Executive – Finance role is part of Sage ’s Global Services Finance Accounts Payable Team . The team is responsible for supporting the wider Finance function by ensuring the accurate processing of supplier invoices, timely payments, and effective management of accounts payable activities. The role plays a critical part in maintaining strong supplier relationships, ensuring compliance with internal controls, and supporting the organization’s financial operations through efficient and accurate transaction processing. Key Responsibilities Execute and support established Accounts Payable processes, controls, and procedures to ensure compliance with company policies and financial standards. Accurately process supplier invoic",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
       "match_group": "Possible matches"
     },
     {
@@ -209,25 +189,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/finance-professional-ai-trainer",
-      "title": "Finance Professional - AI Trainer",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-01",
-      "type": "Finance Analyst / FP&A",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/mercor/jobs/finance-professional-ai-trainer?utm_source=api",
-      "skills": [],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Portuguese / Brazilian Finance Professional Type: Contract Compensation: $80/hour Location: Remote Duration: Minimum four weeks Commitment: 10+ hours/week Role Responsibilities Evaluate financial models and strategies in hedge funds, private equity, and venture capital. Review and provide insights on investment banking and corporate finance projects. Collaborate with AI research teams to enhance financial data analysis. Work independently and asynchronously to meet deadlines and improve fi",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-expert-cpa-required",
       "title": "Accounting Expert - CPA Required",
       "company": "Mercor",
@@ -295,25 +256,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/financial-analyst-ai-trainer",
-      "title": "Financial Analyst - AI Trainer",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-01",
-      "type": "Finance Analyst / FP&A",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/mercor/jobs/financial-analyst-ai-trainer?utm_source=api",
-      "skills": [],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Financial Professional Type: Contract Compensation: $100–$200/hour Location: Remote Role Responsibilities Review AI-generated outputs across finance topics to ensure accuracy and relevance. Verify figures and rules against authoritative sources, performing quantitative checks. Assess financial reasoning and provide structured feedback on model performance . Collaborate with researchers to enhance and refine AI model outputs . Work independently and asynchronously with flexible scheduling t",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-48-hr",
       "title": "Accounting Specialist - Fully Remote | Upto $48/hr",
       "company": "Mercor",
@@ -329,6 +271,27 @@
         "Accounting"
       ],
       "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Chinese (Traditional) Finance Type: Contract Compensation: $40–$49/hour Location: Remote Role Responsibilities Write original multiple-choice questions on Taiwanese or Hong Kong accounting, auditing, and tax in Chinese (Traditional) . Draft exam-style questions with ten answer options and a worked solution. Utilize your professional expertise to ensure high-quality content. Work independently and asynchronously with flexible hours to meet deadlines. Qualifications Must-Hav",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-29-hr",
+      "title": "Accounting Specialist - Fully Remote | Upto $29/hr",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Accounting / AP-AR",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 66,
+      "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-29-hr?utm_source=api",
+      "skills": [
+        "Accounting"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Arabic Finance Type: Contract Compensation: $24–$30/hour Location: Remote Role Responsibilities Write original multiple-choice questions on accounting , auditing , and tax in Arabic for an AI evaluation dataset . Draft exam-style questions from professional expertise, each with ten answer options and a worked solution. Work independently with flexible hours to meet deadlines and improve AI model performance . Qualifications Must-Have Master's or higher in finance , account",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -415,25 +378,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/finance-specialist-ai-trainer",
-      "title": "Finance Specialist - AI Trainer",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-09",
-      "type": "Finance Analyst / FP&A",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/mercor/jobs/finance-specialist-ai-trainer?utm_source=api",
-      "skills": [],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Korean Finance Professional Type: Contract Compensation: $80/hour Location: Remote Duration: Minimum four weeks Commitment: 10+ hours/week Role Responsibilities Evaluate financial models and strategies to enhance AI model training in the finance domain. Review and analyze complex financial data to ensure accuracy and alignment with industry standards. Provide structured feedback to AI research teams to improve training data quality and performance. Collaborate with subject matter experts t",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/operationsarmy/jobs/accounting-contract-processor-delhi-remote",
       "title": "Accounting Contract Processor (Delhi | Remote)",
       "company": "OperationsArmy",
@@ -491,6 +435,55 @@
         "Accounting"
       ],
       "summary": "Accounting Contract Processor (New Delhi) 100% Remote Apply here: Were looking for a highly organized and detail-oriented Accounting Contract Processor to join our remote team. The ideal candidate will have a strong background in accounting and contract administration, with experience working in large corporate environments. Qualifications: 2+ years of relevant accounting experience Prior experience working at a Fortune 500 company Bachelors degree in Business Administration, Finance, or related field B2/C1 English proficiency Proven experience in contract processing or administrative roles Strong attention to detail and data accuracy Excellent time management and organizational skills Proficiency with Google Sheets Responsibilities: Review",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/prescient-security/jobs/certified-public-accountant",
+      "title": "Certified Public Accountant",
+      "company": "Prescient Security",
+      "location": "Remote · India eligible",
+      "date": "2026-11-19",
+      "type": "Accounting / AP-AR",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 60,
+      "url": "https://himalayas.app/companies/prescient-security/jobs/certified-public-accountant?utm_source=api",
+      "skills": [
+        "Accounting",
+        "Audit"
+      ],
+      "summary": "Engagement Manager – CPA SOC 2, Remote, India At Prescient Security , we are on a mission to simplify security and compliance. Our core values are: • Bring Order to Chaos Be Accountable & See it Through • 1000% With You • Support & Collaborate • Think Outside the Box Summary: Do you have a passion for cybersecurity and compliance, along with a sharp eye for detail? At Prescient Security , we are looking for CPAs who are driven to help organizations strengthen their control environments and successfully navigate SOC 2 compliance. Join our team and contribute to delivering high-quality assurance services to growing companies. Essential Duties and Responsibilities: Review SOC 2/ SOC 1 control testing results for completeness, accuracy and reli",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sage/jobs/accounts-payable-executive-finance",
+      "title": "Accounts Payable Executive – Finance",
+      "company": "Sage",
+      "location": "Remote · India eligible",
+      "date": "2026-11-19",
+      "type": "Finance Analyst / FP&A",
+      "level": "0–2 years",
+      "experience": "Minimum 1 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 60,
+      "url": "https://himalayas.app/companies/sage/jobs/accounts-payable-executive-finance?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Reconciliation",
+        "Financial reporting",
+        "Accounts payable",
+        "IFRS",
+        "ERP"
+      ],
+      "summary": "The Accounts Payable Executive – Finance role is part of Sage ’s Global Services Finance Accounts Payable Team . The team is responsible for supporting the wider Finance function by ensuring the accurate processing of supplier invoices, timely payments, and effective management of accounts payable activities. The role plays a critical part in maintaining strong supplier relationships, ensuring compliance with internal controls, and supporting the organization’s financial operations through efficient and accurate transaction processing. Key Responsibilities Execute and support established Accounts Payable processes, controls, and procedures to ensure compliance with company policies and financial standards. Accurately process supplier invoic",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -652,31 +645,6 @@
         "Financial statements"
       ],
       "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/mm-enterprises/jobs/accounting-assistant",
-      "title": "Accounting Assistant",
-      "company": "MM Enterprises",
-      "location": "Remote · India eligible",
-      "date": "2026-11-19",
-      "type": "Accounting / AP-AR",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 48,
-      "url": "https://himalayas.app/companies/mm-enterprises/jobs/accounting-assistant?utm_source=api",
-      "skills": [
-        "Excel",
-        "Reconciliation",
-        "Accounts payable",
-        "Audit",
-        "Payroll"
-      ],
-      "summary": "We’re looking for an Accounts Assistant to take full responsibility for all bank and Inter-company reconciliations within the AGS EMEA Group. You will be an ambitious individual with a desire to start your career in a high performing corporate finance department. Responsibilities: To complete weekly bank reconciliations for designated AGS EMEA entities in various currencies. To ensure all reconciling items are investigated fully and cleared before current month end or detailed explanation on why outstanding provided for month end reconciliation. With the help and assistance of Senior Accountants to continually try to improve processes and tighten controls. To take responsible to follow up on any open items either with various teams includin",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -880,6 +848,31 @@
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
       "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mm-enterprises/jobs/accounting-assistant",
+      "title": "Accounting Assistant",
+      "company": "MM Enterprises",
+      "location": "Remote · India eligible",
+      "date": "2026-11-19",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 42,
+      "url": "https://himalayas.app/companies/mm-enterprises/jobs/accounting-assistant?utm_source=api",
+      "skills": [
+        "Excel",
+        "Reconciliation",
+        "Accounts payable",
+        "Audit",
+        "Payroll"
+      ],
+      "summary": "We’re looking for an Accounts Assistant to take full responsibility for all bank and Inter-company reconciliations within the AGS EMEA Group. You will be an ambitious individual with a desire to start your career in a high performing corporate finance department. Responsibilities: To complete weekly bank reconciliations for designated AGS EMEA entities in various currencies. To ensure all reconciling items are investigated fully and cleared before current month end or detailed explanation on why outstanding provided for month end reconciliation. With the help and assistance of Senior Accountants to continually try to improve processes and tighten controls. To take responsible to follow up on any open items either with various teams includin",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
     }
   ],
   "sources_checked": 46,
@@ -1044,7 +1037,7 @@
     {
       "source": "Himalayas/finance/p3",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "source": "Himalayas/accounting/p1",
@@ -1084,12 +1077,12 @@
     {
       "source": "Himalayas/financial analyst/p2",
       "status": "ok",
-      "matches": 4
+      "matches": 3
     },
     {
       "source": "Himalayas/financial analyst/p3",
       "status": "ok",
-      "matches": 9
+      "matches": 8
     },
     {
       "source": "Himalayas/audit/p1",
@@ -1104,12 +1097,12 @@
     {
       "source": "Himalayas/audit/p3",
       "status": "ok",
-      "matches": 7
+      "matches": 8
     },
     {
       "source": "Himalayas/bookkeeper/p1",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Himalayas/bookkeeper/p2",
