@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:32:31.498382+00:00",
+  "updated_at": "2026-12-20T22:30:32.846997+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 39,
   "jobs": [
@@ -75,30 +75,6 @@
         "Payroll"
       ],
       "summary": "This is a remote position. We are seeking a detail-oriented and proactive Accountant to manage our financial operations, ensure compliance with statutory requirements, and support the business in making data-driven financial decisions. This role will involve end-to-end accounting responsibilities with a focus on Zoho Books, taxation, payroll, and reconciliation, tailored to the needs of a manufacturing environment. Key Responsibilities Zoho Books Management – Maintain and update all financial records in Zoho Books, ensuring accuracy and timely reporting. Expense Management & Bookkeeping – Track, record, and classify expenses with complete supporting documentation. Payroll Management & Processing – Manage monthly payroll, including statutory",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/osome/jobs/accounting-executive-india-12-months-contract",
-      "title": "Accounting Executive (India) - 12 Months Contract",
-      "company": "OSOME",
-      "location": "Remote · India eligible",
-      "date": "2026-12-20",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 1 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 72,
-      "url": "https://himalayas.app/companies/osome/jobs/accounting-executive-india-12-months-contract?utm_source=api",
-      "skills": [
-        "Accounting",
-        "Reconciliation",
-        "Accounts payable",
-        "QuickBooks"
-      ],
-      "summary": "We're Osome - an international fintech startup making the lives of entrepreneurs easier. We help thousands of businesses kick admin, accounting and bookkeeping out of their day-to-day, so they can spend more time on what's important to them. We've developed a unique solution that combines SaaS with a human-in-the-loop approach to provide full-fledged services in real-time. We’re experiencing rapid growth in both client base and team, which now comprises around 500 people across our offices worldwide. As we continue to scale, we’re looking for more bright minds who are excited to make a real impact by solving complex problems. What you'll do: Reconcile bank transactions for your assigned client companies by matching them to supporting docume",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -872,6 +848,31 @@
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
       "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mm-enterprises/jobs/accounting-assistant",
+      "title": "Accounting Assistant",
+      "company": "MM Enterprises",
+      "location": "Remote · India eligible",
+      "date": "2026-11-19",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 42,
+      "url": "https://himalayas.app/companies/mm-enterprises/jobs/accounting-assistant?utm_source=api",
+      "skills": [
+        "Excel",
+        "Reconciliation",
+        "Accounts payable",
+        "Audit",
+        "Payroll"
+      ],
+      "summary": "We’re looking for an Accounts Assistant to take full responsibility for all bank and Inter-company reconciliations within the AGS EMEA Group. You will be an ambitious individual with a desire to start your career in a high performing corporate finance department. Responsibilities: To complete weekly bank reconciliations for designated AGS EMEA entities in various currencies. To ensure all reconciling items are investigated fully and cleared before current month end or detailed explanation on why outstanding provided for month end reconciliation. With the help and assistance of Senior Accountants to continually try to improve processes and tighten controls. To take responsible to follow up on any open items either with various teams includin",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
     }
   ],
   "sources_checked": 46,
@@ -1056,7 +1057,7 @@
     {
       "source": "Himalayas/accounts payable/p1",
       "status": "ok",
-      "matches": 3
+      "matches": 2
     },
     {
       "source": "Himalayas/accounts payable/p2",
@@ -1066,7 +1067,7 @@
     {
       "source": "Himalayas/accounts payable/p3",
       "status": "ok",
-      "matches": 5
+      "matches": 6
     },
     {
       "source": "Himalayas/financial analyst/p1",
@@ -1101,7 +1102,7 @@
     {
       "source": "Himalayas/bookkeeper/p1",
       "status": "ok",
-      "matches": 3
+      "matches": 2
     },
     {
       "source": "Himalayas/bookkeeper/p2",
