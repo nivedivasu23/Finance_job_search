@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:30:32.846997+00:00",
+  "updated_at": "2026-12-21T02:16:19.550014+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 39,
   "jobs": [
@@ -29,27 +29,6 @@
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
       "match_group": "Best matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-47-hr",
-      "title": "Accounting Specialist - Fully Remote | Upto $47/hr",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-13",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 72,
-      "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-47-hr?utm_source=api",
-      "skills": [
-        "Accounting"
-      ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Danish Finance Type: Contract Compensation: $39–$47/hour Location: Remote Role Responsibilities Write original multiple-choice questions on Danish accounting, auditing, and tax for an AI evaluation dataset . Draft exam-style questions from your own professional expertise, each with ten answer options and a worked solution. Work independently and asynchronously with flexible hours to meet deadlines while enhancing AI model performance . Qualifications Must-Have Master's or ",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
     },
     {
       "id": "him:https://himalayas.app/companies/growthax/jobs/accountant",
@@ -378,6 +357,27 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-47-hr",
+      "title": "Accounting Specialist - Fully Remote | Upto $47/hr",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-13",
+      "type": "Accounting / AP-AR",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 66,
+      "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-47-hr?utm_source=api",
+      "skills": [
+        "Accounting"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Danish Finance Type: Contract Compensation: $39–$47/hour Location: Remote Role Responsibilities Write original multiple-choice questions on Danish accounting, auditing, and tax for an AI evaluation dataset . Draft exam-style questions from your own professional expertise, each with ten answer options and a worked solution. Work independently and asynchronously with flexible hours to meet deadlines while enhancing AI model performance . Qualifications Must-Have Master's or ",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "him:https://himalayas.app/companies/operationsarmy/jobs/accounting-contract-processor-delhi-remote",
       "title": "Accounting Contract Processor (Delhi | Remote)",
       "company": "OperationsArmy",
@@ -602,28 +602,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/financial-analyst-fully-remote-upto-70-hr-2182025564",
-      "title": "Financial Analyst - Fully Remote | Upto $70/hr",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-18",
-      "type": "Finance Analyst / FP&A",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 54,
-      "url": "https://himalayas.app/companies/mercor/jobs/financial-analyst-fully-remote-upto-70-hr-2182025564?utm_source=api",
-      "skills": [
-        "Excel",
-        "IFRS"
-      ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Non-Investment Finance Expert (CL Funnel) Type: Contract Compensation: $70/hour Location: Remote Role Responsibilities Build and review deliverables such as PnL and mark-to-market reconciliations , vendor payment reconciliations, and integrated 3-statement models. Evaluate AI-generated attempts against professional standards in complex, document-heavy finance scenarios. Reason from primary sources like term sheets and trial balances to identify material information. Write clear, CFO/partne",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/volga-partners/jobs/bengali-language-tax-accounting-auditing-specialist-sme-ai-evaluator",
       "title": "Bengali Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
       "company": "Volga Partners",
@@ -645,6 +623,33 @@
         "Financial statements"
       ],
       "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/ishir/jobs/accounts-receivable-ar-executive-us-night-shift",
+      "title": "Accounts Receivable (AR) Executive- US Night Shift",
+      "company": "ISHIR",
+      "location": "Remote · India eligible",
+      "date": "2026-12-20",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/ishir/jobs/accounts-receivable-ar-executive-us-night-shift?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Reconciliation",
+        "Accounts receivable",
+        "Audit",
+        "ERP",
+        "MIS"
+      ],
+      "summary": "Department: Finance & Accounts Job Title: Accounts Receivable (AR) Executive Experience: 1 Year Shift: US- Night Shift Job Summary We are looking for a detail-oriented and proactive Accounts Receivable (AR) Executive to manage invoicing, revenue recognition, payment follow-ups, bank reconciliations, and customer communication. The ideal candidate should have a good understanding of accounting principles, strong analytical skills, and excellent communication skills to handle customer queries and escalations effectively. Key Responsibilities Accounting & Revenue Recognition Apply basic accounting principles, particularly those related to revenue recognition. Ensure accurate accounting entries and timely recording of financial transactions. Su",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -880,7 +885,7 @@
     "configured": 52,
     "successful": 46,
     "failed": 6,
-    "with_matches": 21
+    "with_matches": 20
   },
   "sources": [
     {
@@ -1037,12 +1042,12 @@
     {
       "source": "Himalayas/finance/p3",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     },
     {
       "source": "Himalayas/accounting/p1",
       "status": "ok",
-      "matches": 4
+      "matches": 5
     },
     {
       "source": "Himalayas/accounting/p2",
@@ -1077,7 +1082,7 @@
     {
       "source": "Himalayas/financial analyst/p2",
       "status": "ok",
-      "matches": 3
+      "matches": 2
     },
     {
       "source": "Himalayas/financial analyst/p3",
