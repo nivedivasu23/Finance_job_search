@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T02:16:19.550014+00:00",
+  "updated_at": "2026-12-21T09:12:31.275468+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 39,
+  "total": 40,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
@@ -54,6 +54,30 @@
         "Payroll"
       ],
       "summary": "This is a remote position. We are seeking a detail-oriented and proactive Accountant to manage our financial operations, ensure compliance with statutory requirements, and support the business in making data-driven financial decisions. This role will involve end-to-end accounting responsibilities with a focus on Zoho Books, taxation, payroll, and reconciliation, tailored to the needs of a manufacturing environment. Key Responsibilities Zoho Books Management – Maintain and update all financial records in Zoho Books, ensuring accuracy and timely reporting. Expense Management & Bookkeeping – Track, record, and classify expenses with complete supporting documentation. Payroll Management & Processing – Manage monthly payroll, including statutory",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/osome/jobs/accountant-12-months-contract",
+      "title": "Accountant - 12 Months Contract",
+      "company": "OSOME",
+      "location": "Remote · India eligible",
+      "date": "2026-12-21",
+      "type": "Accounting / AP-AR",
+      "level": "0–2 years",
+      "experience": "Minimum 1 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 72,
+      "url": "https://himalayas.app/companies/osome/jobs/accountant-12-months-contract?utm_source=api",
+      "skills": [
+        "Excel",
+        "GST",
+        "Accounting",
+        "Payroll"
+      ],
+      "summary": "We're Osome - an international fintech startup making the lives of entrepreneurs easier. We help thousands of businesses kick admin, accounting and bookkeeping out of their day-to-day, so they can spend more time on what's important to them. We've developed a unique solution that combines SaaS with a human-in-the-loop approach to provide full-fledged services in real-time. We’re experiencing rapid growth in both client base and team, which now comprises around 500 people across our offices worldwide. As we continue to scale, we’re looking for more bright minds who are excited to make a real impact by solving complex problems. What to expect: Complete at least 15 UFS per month. Ensure high-quality and accurate reports for all assigned client",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -1047,7 +1071,7 @@
     {
       "source": "Himalayas/accounting/p1",
       "status": "ok",
-      "matches": 5
+      "matches": 6
     },
     {
       "source": "Himalayas/accounting/p2",
@@ -1057,7 +1081,7 @@
     {
       "source": "Himalayas/accounting/p3",
       "status": "ok",
-      "matches": 3
+      "matches": 2
     },
     {
       "source": "Himalayas/accounts payable/p1",
