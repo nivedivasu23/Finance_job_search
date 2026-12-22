@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T09:04:20.366234+00:00",
+  "updated_at": "2026-12-22T16:54:47.951755+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 40,
+  "total": 38,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
@@ -552,30 +552,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/danaher/jobs/it-sap-finance-specialist-erp-fi-co",
-      "title": "IT SAP Finance Specialist, ERP (FI/CO)",
-      "company": "Danaher",
-      "location": "Remote · India eligible",
-      "date": "2026-12-15",
-      "type": "Finance Analyst / FP&A",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 54,
-      "url": "https://himalayas.app/companies/danaher/jobs/it-sap-finance-specialist-erp-fi-co?utm_source=api",
-      "skills": [
-        "SAP",
-        "Accounting",
-        "Audit",
-        "ERP"
-      ],
-      "summary": "Bring more to life. Are you ready to accelerate your potential and make a real difference within life sciences, diagnostics and biotechnology? At Leica Microsystems, one of Danaher ’s 15+ operating companies, our work saves lives—and we’re all united by a shared commitment to innovate for tangible impact. You’ll thrive in a culture of belonging where you and your unique viewpoint matter. And by harnessing Danaher ’s system of continuous improvement, you help turn ideas into impact – innovating at the speed of life. Shape the Future with Us! At Leica Microsystems, we have been shaping the future for over 175 years with groundbreaking optical and digital solutions. With a culture rooted in customer focus, innovation, and teamwork, we lead the",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/gusti-leder-gmbh/jobs/accounts-executive-remote",
       "title": "Accounts Executive | Remote",
       "company": "Gusti Leder GmbH",
@@ -857,31 +833,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/mm-enterprises/jobs/accounting-assistant",
-      "title": "Accounting Assistant",
-      "company": "MM Enterprises",
-      "location": "Remote · India eligible",
-      "date": "2026-11-19",
-      "type": "Accounting / AP-AR",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 42,
-      "url": "https://himalayas.app/companies/mm-enterprises/jobs/accounting-assistant?utm_source=api",
-      "skills": [
-        "Excel",
-        "Reconciliation",
-        "Accounts payable",
-        "Audit",
-        "Payroll"
-      ],
-      "summary": "We’re looking for an Accounts Assistant to take full responsibility for all bank and Inter-company reconciliations within the AGS EMEA Group. You will be an ambitious individual with a desire to start your career in a high performing corporate finance department. Responsibilities: To complete weekly bank reconciliations for designated AGS EMEA entities in various currencies. To ensure all reconciling items are investigated fully and cleared before current month end or detailed explanation on why outstanding provided for month end reconciliation. With the help and assistance of Senior Accountants to continually try to improve processes and tighten controls. To take responsible to follow up on any open items either with various teams includin",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/altisource/jobs/analyst-accounts-payable",
       "title": "Analyst, Accounts Payable",
       "company": "Altisource",
@@ -1057,7 +1008,7 @@
     {
       "source": "Himalayas/finance/p1",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "source": "Himalayas/finance/p2",
@@ -1072,7 +1023,7 @@
     {
       "source": "Himalayas/accounting/p1",
       "status": "ok",
-      "matches": 6
+      "matches": 5
     },
     {
       "source": "Himalayas/accounting/p2",
@@ -1097,12 +1048,12 @@
     {
       "source": "Himalayas/accounts payable/p3",
       "status": "ok",
-      "matches": 6
+      "matches": 5
     },
     {
       "source": "Himalayas/financial analyst/p1",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "source": "Himalayas/financial analyst/p2",
@@ -1127,7 +1078,7 @@
     {
       "source": "Himalayas/audit/p3",
       "status": "ok",
-      "matches": 7
+      "matches": 8
     },
     {
       "source": "Himalayas/bookkeeper/p1",
