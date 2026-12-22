@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T16:54:47.951755+00:00",
+  "updated_at": "2026-12-22T22:06:22.111849+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 38,
+  "total": 39,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
@@ -656,6 +656,29 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/wwf-international/jobs/specialist-financial-operations-accounting-wwf-international",
+      "title": "Specialist, Financial & Operations Accounting - WWF International",
+      "company": "WWF International",
+      "location": "Remote · India eligible",
+      "date": "2026-12-22",
+      "type": "Finance Analyst / FP&A",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/wwf-international/jobs/specialist-financial-operations-accounting-wwf-international?utm_source=api",
+      "skills": [
+        "Accounting",
+        "Financial reporting",
+        "Audit"
+      ],
+      "summary": "CONTRACT TERM: FIXED TERM 18 MONTHS (WITH POSSIBILITY OF ANOTHER 6 MONTHS EXTENSION) PREFERRED LOCATION: ASIA PACIFIC REGION / AFRICA REGION Please note that recruitment for this vacancy is managed exclusively by WWF International . Due to the high volume of applications we receive, we may not be able to respond to individual enquiries or provide updates on application status. We kindly ask candidates not to contact local WWF offices regarding this position and to await communication from our recruitment team. 1 MISSION OF THE DEPARTMENT Enabling WWF mission delivery through the continuous pursuit of the optimum balance between efficiency and effectiveness with respect to internal systems, tools, and processes. This will be achieved via the",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "him:https://himalayas.app/companies/menafoods/jobs/accountant-and-data-entry-specialist",
       "title": "Accountant and Data Entry Specialist",
       "company": "MENAFoods",
@@ -1023,7 +1046,7 @@
     {
       "source": "Himalayas/accounting/p1",
       "status": "ok",
-      "matches": 5
+      "matches": 6
     },
     {
       "source": "Himalayas/accounting/p2",
@@ -1063,12 +1086,12 @@
     {
       "source": "Himalayas/financial analyst/p3",
       "status": "ok",
-      "matches": 8
+      "matches": 9
     },
     {
       "source": "Himalayas/audit/p1",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Himalayas/audit/p2",
