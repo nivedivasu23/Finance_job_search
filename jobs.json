@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:09:21.982370+00:00",
+  "updated_at": "2026-12-22T01:32:52.375821+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 40,
   "jobs": [
@@ -13,7 +13,7 @@
       "level": "Fresher / Intern",
       "experience": "Not stated; verify with employer",
       "fresher_confirmed": true,
-      "fit_score": 86,
+      "fit_score": 80,
       "url": "https://himalayas.app/companies/sprinto/jobs/finance-intern-remote?utm_source=api",
       "skills": [
         "Accounting",
@@ -680,28 +680,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/altisource/jobs/analyst-accounts-payable",
-      "title": "Analyst, Accounts Payable",
-      "company": "Altisource",
-      "location": "Remote · India eligible",
-      "date": "2026-11-21",
-      "type": "Accounting / AP-AR",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 48,
-      "url": "https://himalayas.app/companies/altisource/jobs/analyst-accounts-payable?utm_source=api",
-      "skills": [
-        "Accounts payable",
-        "Audit"
-      ],
-      "summary": "· Receiving and verifying invoices from vendors and suppliers. · Understand India vendor withholding Tax percentage and deductions. . Processing payments to vendors as per company policies. · Reconciling payable reports each month to confirm that all amounts paid were accurate · Solving payment or invoice discrepancies and documentation. · Experience on preparing monthly/annual schedules to Balance sheet. · Able to manage the Internal/External/Sox Audit. B. Com/MBA- Finance with 2 or more Years of Experience in Accounts Payable. WORKING AT ALTISOURCE ADVANTAGES Prosperity Competitive salary based on your experience and skills – we believe the top talent deserves the top rupee Good Health Comprehensive insurance plans ;- Medical insurance fo",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/menafoods/jobs/accountant-and-data-entry-specialist",
       "title": "Accountant and Data Entry Specialist",
       "company": "MENAFoods",
@@ -898,6 +876,28 @@
         "Payroll"
       ],
       "summary": "We’re looking for an Accounts Assistant to take full responsibility for all bank and Inter-company reconciliations within the AGS EMEA Group. You will be an ambitious individual with a desire to start your career in a high performing corporate finance department. Responsibilities: To complete weekly bank reconciliations for designated AGS EMEA entities in various currencies. To ensure all reconciling items are investigated fully and cleared before current month end or detailed explanation on why outstanding provided for month end reconciliation. With the help and assistance of Senior Accountants to continually try to improve processes and tighten controls. To take responsible to follow up on any open items either with various teams includin",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/altisource/jobs/analyst-accounts-payable",
+      "title": "Analyst, Accounts Payable",
+      "company": "Altisource",
+      "location": "Remote · India eligible",
+      "date": "2026-11-21",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 42,
+      "url": "https://himalayas.app/companies/altisource/jobs/analyst-accounts-payable?utm_source=api",
+      "skills": [
+        "Accounts payable",
+        "Audit"
+      ],
+      "summary": "· Receiving and verifying invoices from vendors and suppliers. · Understand India vendor withholding Tax percentage and deductions. . Processing payments to vendors as per company policies. · Reconciling payable reports each month to confirm that all amounts paid were accurate · Solving payment or invoice discrepancies and documentation. · Experience on preparing monthly/annual schedules to Balance sheet. · Able to manage the Internal/External/Sox Audit. B. Com/MBA- Finance with 2 or more Years of Experience in Accounts Payable. WORKING AT ALTISOURCE ADVANTAGES Prosperity Competitive salary based on your experience and skills – we believe the top talent deserves the top rupee Good Health Comprehensive insurance plans ;- Medical insurance fo",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
