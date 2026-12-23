@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:31:19.388264+00:00",
+  "updated_at": "2026-12-23T10:18:45.381385+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 39,
   "jobs": [
@@ -78,6 +78,37 @@
         "Payroll"
       ],
       "summary": "We're Osome - an international fintech startup making the lives of entrepreneurs easier. We help thousands of businesses kick admin, accounting and bookkeeping out of their day-to-day, so they can spend more time on what's important to them. We've developed a unique solution that combines SaaS with a human-in-the-loop approach to provide full-fledged services in real-time. We’re experiencing rapid growth in both client base and team, which now comprises around 500 people across our offices worldwide. As we continue to scale, we’re looking for more bright minds who are excited to make a real impact by solving complex problems. What to expect: Complete at least 15 UFS per month. Ensure high-quality and accurate reports for all assigned client",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/refold-ai/jobs/strategic-finance-associate-4215493913",
+      "title": "Strategic Finance Associate",
+      "company": "Refold AI",
+      "location": "Remote · India eligible",
+      "date": "2026-12-23",
+      "type": "Finance Analyst / FP&A",
+      "level": "0–2 years",
+      "experience": "Minimum 1 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 72,
+      "url": "https://himalayas.app/companies/refold-ai/jobs/strategic-finance-associate-4215493913?utm_source=api",
+      "skills": [
+        "Excel",
+        "GST",
+        "TDS",
+        "Accounting",
+        "Financial reporting",
+        "Accounts payable",
+        "Accounts receivable",
+        "Audit",
+        "ERP",
+        "MIS",
+        "Financial statements"
+      ],
+      "summary": "About Refold AI Refold AI is the AI integration platform built for agents, made for modern SaaS companies that need to ship enterprise integrations at scale. We're reimagining integrations with AI agents that work like business consultants and integration engineers, building them 10x faster, in hours instead of days. The payoff: integrations stop being a bottleneck that costs you deals and burns margin, and become a growth engine. You win the enterprise deals that hinge on them, onboard faster, and scale without an army of consultants. We've grown rapidly, reaching seven-figure ARR and 30+ paying customers, powering the product and professional services teams at modern SaaS companies, from Incorta, Kantata, and Coupa to Highradius, Naehas, ",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -575,33 +606,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/business-financial-group/jobs/accounts-assistant",
-      "title": "Accounts Assistant",
-      "company": "Business Financial Group",
-      "location": "Remote · India eligible",
-      "date": "2026-12-18",
-      "type": "Accounting / AP-AR",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 54,
-      "url": "https://himalayas.app/companies/business-financial-group/jobs/accounts-assistant?utm_source=api",
-      "skills": [
-        "Excel",
-        "GST",
-        "TDS",
-        "Accounting",
-        "Reconciliation",
-        "Accounts payable",
-        "Payroll"
-      ],
-      "summary": "This is a remote position. Accounts Assistant – Finance & Accounts Location: Remote, India Employment Type: Full-time Department: Finance & Accounts Reports To: Finance Manager About the Company Business Financial Group (BFG) is a US-based CPA firm providing accounting, taxation, payroll, and advisory services. BFG Global Services Private Limited is its sister company in India, supporting students pursuing US taxation education. Job Overview We are looking for a detail-oriented Accounts Assistant to support the Finance Manager in managing the day-to-day accounting operations of both companies. The role involves bookkeeping, bank reconciliation, accounts payable and receivable, expense processing, payroll support, and statutory compliance. T",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/volga-partners/jobs/bengali-language-tax-accounting-auditing-specialist-sme-ai-evaluator",
       "title": "Bengali Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
       "company": "Volga Partners",
@@ -1031,12 +1035,12 @@
     {
       "source": "Himalayas/finance/p1",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     },
     {
       "source": "Himalayas/finance/p2",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     },
     {
       "source": "Himalayas/finance/p3",
@@ -1051,7 +1055,7 @@
     {
       "source": "Himalayas/accounting/p2",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Himalayas/accounting/p3",
@@ -1081,7 +1085,7 @@
     {
       "source": "Himalayas/financial analyst/p2",
       "status": "ok",
-      "matches": 2
+      "matches": 3
     },
     {
       "source": "Himalayas/financial analyst/p3",
