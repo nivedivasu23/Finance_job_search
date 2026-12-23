@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:55:58.287122+00:00",
+  "updated_at": "2026-12-23T23:09:21.922610+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 39,
   "jobs": [
@@ -887,7 +887,7 @@
     "configured": 52,
     "successful": 45,
     "failed": 7,
-    "with_matches": 20
+    "with_matches": 21
   },
   "sources": [
     {
@@ -1045,7 +1045,7 @@
     {
       "source": "Himalayas/finance/p3",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     },
     {
       "source": "Himalayas/accounting/p1",
