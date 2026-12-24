@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T03:24:26.966986+00:00",
+  "updated_at": "2026-12-24T11:38:11.055832+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 39,
+  "total": 42,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
@@ -498,28 +498,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/prescient-security/jobs/certified-public-accountant",
-      "title": "Certified Public Accountant",
-      "company": "Prescient Security",
-      "location": "Remote · India eligible",
-      "date": "2026-11-19",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 60,
-      "url": "https://himalayas.app/companies/prescient-security/jobs/certified-public-accountant?utm_source=api",
-      "skills": [
-        "Accounting",
-        "Audit"
-      ],
-      "summary": "Engagement Manager – CPA SOC 2, Remote, India At Prescient Security , we are on a mission to simplify security and compliance. Our core values are: • Bring Order to Chaos Be Accountable & See it Through • 1000% With You • Support & Collaborate • Think Outside the Box Summary: Do you have a passion for cybersecurity and compliance, along with a sharp eye for detail? At Prescient Security , we are looking for CPAs who are driven to help organizations strengthen their control environments and successfully navigate SOC 2 compliance. Join our team and contribute to delivering high-quality assurance services to growing companies. Essential Duties and Responsibilities: Review SOC 2/ SOC 1 control testing results for completeness, accuracy and reli",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/adm-group/jobs/accounts-and-finance-operations-executive-remote-ahmedabad-4725437999",
       "title": "Accounts and Finance Operations Executive (Remote - Ahmedabad)",
       "company": "adm Group",
@@ -654,6 +632,114 @@
         "Audit"
       ],
       "summary": "CONTRACT TERM: FIXED TERM 18 MONTHS (WITH POSSIBILITY OF ANOTHER 6 MONTHS EXTENSION) PREFERRED LOCATION: ASIA PACIFIC REGION / AFRICA REGION Please note that recruitment for this vacancy is managed exclusively by WWF International . Due to the high volume of applications we receive, we may not be able to respond to individual enquiries or provide updates on application status. We kindly ask candidates not to contact local WWF offices regarding this position and to await communication from our recruitment team. 1 MISSION OF THE DEPARTMENT Enabling WWF mission delivery through the continuous pursuit of the optimum balance between efficiency and effectiveness with respect to internal systems, tools, and processes. This will be achieved via the",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/volga-partners/jobs/telugu-tax-accounting-auditing-specialist-sme-ai-evaluator",
+      "title": "Telugu | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+      "company": "Volga Partners",
+      "location": "Remote · India eligible",
+      "date": "2026-12-24",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/volga-partners/jobs/telugu-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Reconciliation",
+        "Financial reporting",
+        "Audit",
+        "ERP",
+        "Financial statements"
+      ],
+      "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/volga-partners/jobs/tamil-tax-accounting-auditing-specialist-sme-ai-evaluator",
+      "title": "Tamil | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+      "company": "Volga Partners",
+      "location": "Remote · India eligible",
+      "date": "2026-12-24",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/volga-partners/jobs/tamil-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Reconciliation",
+        "Financial reporting",
+        "Audit",
+        "ERP",
+        "Financial statements"
+      ],
+      "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/volga-partners/jobs/hindi-tax-accounting-auditing-specialist-sme-ai-evaluator",
+      "title": "Hindi | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+      "company": "Volga Partners",
+      "location": "Remote · India eligible",
+      "date": "2026-12-24",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/volga-partners/jobs/hindi-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Reconciliation",
+        "Financial reporting",
+        "Audit",
+        "ERP",
+        "Financial statements"
+      ],
+      "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/volga-partners/jobs/marathi-tax-accounting-auditing-specialist-sme-ai-evaluator",
+      "title": "Marathi | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+      "company": "Volga Partners",
+      "location": "Remote · India eligible",
+      "date": "2026-12-24",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/volga-partners/jobs/marathi-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Reconciliation",
+        "Financial reporting",
+        "Audit",
+        "ERP",
+        "Financial statements"
+      ],
+      "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -1050,17 +1136,17 @@
     {
       "source": "Himalayas/accounting/p1",
       "status": "ok",
-      "matches": 7
+      "matches": 11
     },
     {
       "source": "Himalayas/accounting/p2",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "source": "Himalayas/accounting/p3",
       "status": "ok",
-      "matches": 6
+      "matches": 7
     },
     {
       "source": "Himalayas/accounts payable/p1",
@@ -1085,22 +1171,22 @@
     {
       "source": "Himalayas/financial analyst/p2",
       "status": "ok",
-      "matches": 9
+      "matches": 8
     },
     {
       "source": "Himalayas/financial analyst/p3",
       "status": "ok",
-      "matches": 1
+      "matches": 3
     },
     {
       "source": "Himalayas/audit/p1",
       "status": "ok",
-      "matches": 3
+      "matches": 6
     },
     {
       "source": "Himalayas/audit/p2",
       "status": "ok",
-      "matches": 7
+      "matches": 6
     },
     {
       "source": "Himalayas/audit/p3",
@@ -1120,17 +1206,17 @@
     {
       "source": "Himalayas/tax/p1",
       "status": "ok",
-      "matches": 4
+      "matches": 8
     },
     {
       "source": "Himalayas/tax/p2",
       "status": "ok",
-      "matches": 9
+      "matches": 7
     },
     {
       "source": "Himalayas/tax/p3",
       "status": "ok",
-      "matches": 2
+      "matches": 4
     },
     {
       "source": "Remotive/global",
