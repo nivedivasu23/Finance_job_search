@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T14:50:40.584315+00:00",
+  "updated_at": "2026-12-25T20:36:24.313821+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 44,
+  "total": 45,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
@@ -771,6 +771,25 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/financial-analyst-ai-trainer-3661982910",
+      "title": "Financial Analyst - AI Trainer",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-25",
+      "type": "Finance Analyst / FP&A",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/mercor/jobs/financial-analyst-ai-trainer-3661982910?utm_source=api",
+      "skills": [],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Financial Professional Type: Contract Compensation: $100–$200/hour Location: Remote Role Responsibilities Review AI-generated outputs across a range of finance topics. Verify figures and rules against authoritative sources, including quantitative checks. Assess financial reasoning and provide structured feedback on model performance . Collaborate with researchers to assess and improve model performance . Work independently and asynchronously with flexible scheduling. Qualifications Must-Ha",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "him:https://himalayas.app/companies/cruciallogics/jobs/financial-analyst-billing-revenue-operations",
       "title": "Financial Analyst – Billing & Revenue Operations",
       "company": "CrucialLogics",
@@ -1173,7 +1192,7 @@
     {
       "source": "Himalayas/finance/p1",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Himalayas/finance/p2",
