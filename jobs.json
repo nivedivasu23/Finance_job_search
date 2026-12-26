@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:36:24.313821+00:00",
+  "updated_at": "2026-12-26T01:16:32.704672+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 45,
   "jobs": [
@@ -1202,7 +1202,7 @@
     {
       "source": "Himalayas/finance/p3",
       "status": "ok",
-      "matches": 4
+      "matches": 3
     },
     {
       "source": "Himalayas/accounting/p1",
@@ -1237,17 +1237,17 @@
     {
       "source": "Himalayas/financial analyst/p1",
       "status": "ok",
-      "matches": 4
+      "matches": 5
     },
     {
       "source": "Himalayas/financial analyst/p2",
       "status": "ok",
-      "matches": 6
+      "matches": 5
     },
     {
       "source": "Himalayas/financial analyst/p3",
       "status": "ok",
-      "matches": 4
+      "matches": 6
     },
     {
       "source": "Himalayas/audit/p1",
@@ -1282,7 +1282,7 @@
     {
       "source": "Himalayas/tax/p2",
       "status": "ok",
-      "matches": 7
+      "matches": 8
     },
     {
       "source": "Himalayas/tax/p3",
