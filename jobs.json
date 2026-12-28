@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:55:54.665405+00:00",
+  "updated_at": "2026-12-28T02:53:46.810958+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 45,
   "jobs": [
@@ -542,33 +542,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/ishir/jobs/accounts-receivable-ar-executive-us-night-shift",
-      "title": "Accounts Receivable (AR) Executive- US Night Shift",
-      "company": "ISHIR",
-      "location": "Remote · India eligible",
-      "date": "2026-12-20",
-      "type": "Accounting / AP-AR",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 54,
-      "url": "https://himalayas.app/companies/ishir/jobs/accounts-receivable-ar-executive-us-night-shift?utm_source=api",
-      "skills": [
-        "Excel",
-        "Accounting",
-        "Reconciliation",
-        "Accounts receivable",
-        "Audit",
-        "ERP",
-        "MIS"
-      ],
-      "summary": "Department: Finance & Accounts Job Title: Accounts Receivable (AR) Executive Experience: 1 Year Shift: US- Night Shift Job Summary We are looking for a detail-oriented and proactive Accounts Receivable (AR) Executive to manage invoicing, revenue recognition, payment follow-ups, bank reconciliations, and customer communication. The ideal candidate should have a good understanding of accounting principles, strong analytical skills, and excellent communication skills to handle customer queries and escalations effectively. Key Responsibilities Accounting & Revenue Recognition Apply basic accounting principles, particularly those related to revenue recognition. Ensure accurate accounting entries and timely recording of financial transactions. Su",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/wwf-international/jobs/specialist-financial-operations-accounting-wwf-international",
       "title": "Specialist, Financial & Operations Accounting - WWF International",
       "company": "WWF International",
@@ -1015,6 +988,33 @@
         "Financial statements"
       ],
       "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/ishir/jobs/accounts-receivable-ar-executive-us-night-shift",
+      "title": "Accounts Receivable (AR) Executive- US Night Shift",
+      "company": "ISHIR",
+      "location": "Remote · India eligible",
+      "date": "2026-12-20",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 48,
+      "url": "https://himalayas.app/companies/ishir/jobs/accounts-receivable-ar-executive-us-night-shift?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Reconciliation",
+        "Accounts receivable",
+        "Audit",
+        "ERP",
+        "MIS"
+      ],
+      "summary": "Department: Finance & Accounts Job Title: Accounts Receivable (AR) Executive Experience: 1 Year Shift: US- Night Shift Job Summary We are looking for a detail-oriented and proactive Accounts Receivable (AR) Executive to manage invoicing, revenue recognition, payment follow-ups, bank reconciliations, and customer communication. The ideal candidate should have a good understanding of accounting principles, strong analytical skills, and excellent communication skills to handle customer queries and escalations effectively. Key Responsibilities Accounting & Revenue Recognition Apply basic accounting principles, particularly those related to revenue recognition. Ensure accurate accounting entries and timely recording of financial transactions. Su",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
