@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T04:40:42.052597+00:00",
+  "updated_at": "2026-12-29T13:38:24.325127+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 44,
+  "total": 42,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
@@ -409,33 +409,6 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/sage/jobs/accounts-payable-executive-finance",
-      "title": "Accounts Payable Executive – Finance",
-      "company": "Sage",
-      "location": "Remote · India eligible",
-      "date": "2026-11-19",
-      "type": "Finance Analyst / FP&A",
-      "level": "0–2 years",
-      "experience": "Minimum 1 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 60,
-      "url": "https://himalayas.app/companies/sage/jobs/accounts-payable-executive-finance?utm_source=api",
-      "skills": [
-        "Excel",
-        "Accounting",
-        "Reconciliation",
-        "Financial reporting",
-        "Accounts payable",
-        "IFRS",
-        "ERP"
-      ],
-      "summary": "The Accounts Payable Executive – Finance role is part of Sage ’s Global Services Finance Accounts Payable Team . The team is responsible for supporting the wider Finance function by ensuring the accurate processing of supplier invoices, timely payments, and effective management of accounts payable activities. The role plays a critical part in maintaining strong supplier relationships, ensuring compliance with internal controls, and supporting the organization’s financial operations through efficient and accurate transaction processing. Key Responsibilities Execute and support established Accounts Payable processes, controls, and procedures to ensure compliance with company policies and financial standards. Accurately process supplier invoic",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
       "id": "him:https://himalayas.app/companies/adm-group/jobs/accounts-and-finance-operations-executive-remote-ahmedabad-4725437999",
       "title": "Accounts and Finance Operations Executive (Remote - Ahmedabad)",
       "company": "adm Group",
@@ -475,25 +448,6 @@
       "skills": [],
       "summary": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own. We started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific. We're co-headquartered in San Francisco and Singapore, with more than 2,700 people across 27 offices. We hire builders wit",
       "source": "Ashby",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Bengaluru",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "lever:cred:3872db15-6c0d-4711-ad76-85bf935ded1f",
-      "title": "business analyst – business finance, strategy, and ir",
-      "company": "cred",
-      "location": "bengaluru",
-      "date": "2026-12-11",
-      "type": "Finance Analyst / FP&A",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 58,
-      "url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
-      "skills": [],
-      "summary": "what is CRED? CRED is an exclusive community for india’s most trustworthy and creditworthy individuals, where the members are rewarded for good financial behavior. CRED was born out of a need to bring back the focus on a long lost virtue, one of trust, the idea being to create a community centered around this virtue. a community that constantly strives to become more virtuous in this regard till they finally scale their behavior to create a utopia where being trustworthy is the norm and not the exception. to build a community like this requires a community of its own; a community special in its own way, working towards making this vision come true. here’s a thought experiment: what do you get when you put a group of incredibly passionate an",
-      "source": "Lever",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Bengaluru",
       "match_group": "Possible matches"
@@ -1030,7 +984,7 @@
     "configured": 52,
     "successful": 45,
     "failed": 7,
-    "with_matches": 21
+    "with_matches": 20
   },
   "sources": [
     {
@@ -1081,7 +1035,7 @@
     {
       "source": "lever/cred",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     },
     {
       "source": "lever/meesho",
@@ -1198,12 +1152,12 @@
     {
       "source": "Himalayas/accounting/p2",
       "status": "ok",
-      "matches": 3
+      "matches": 4
     },
     {
       "source": "Himalayas/accounting/p3",
       "status": "ok",
-      "matches": 7
+      "matches": 6
     },
     {
       "source": "Himalayas/accounts payable/p1",
@@ -1213,12 +1167,12 @@
     {
       "source": "Himalayas/accounts payable/p2",
       "status": "ok",
-      "matches": 2
+      "matches": 3
     },
     {
       "source": "Himalayas/accounts payable/p3",
       "status": "ok",
-      "matches": 6
+      "matches": 4
     },
     {
       "source": "Himalayas/financial analyst/p1",
@@ -1228,12 +1182,12 @@
     {
       "source": "Himalayas/financial analyst/p2",
       "status": "ok",
-      "matches": 5
+      "matches": 6
     },
     {
       "source": "Himalayas/financial analyst/p3",
       "status": "ok",
-      "matches": 4
+      "matches": 3
     },
     {
       "source": "Himalayas/audit/p1",
@@ -1248,7 +1202,7 @@
     {
       "source": "Himalayas/audit/p3",
       "status": "ok",
-      "matches": 5
+      "matches": 6
     },
     {
       "source": "Himalayas/bookkeeper/p1",
