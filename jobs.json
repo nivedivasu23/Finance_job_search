@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:36:42.343772+00:00",
+  "updated_at": "2026-12-29T04:40:42.052597+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 44,
   "jobs": [
@@ -29,30 +29,6 @@
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
       "match_group": "Best matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/osome/jobs/accountant-12-months-contract",
-      "title": "Accountant - 12 Months Contract",
-      "company": "OSOME",
-      "location": "Remote · India eligible",
-      "date": "2026-12-21",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 1 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 72,
-      "url": "https://himalayas.app/companies/osome/jobs/accountant-12-months-contract?utm_source=api",
-      "skills": [
-        "Excel",
-        "GST",
-        "Accounting",
-        "Payroll"
-      ],
-      "summary": "We're Osome - an international fintech startup making the lives of entrepreneurs easier. We help thousands of businesses kick admin, accounting and bookkeeping out of their day-to-day, so they can spend more time on what's important to them. We've developed a unique solution that combines SaaS with a human-in-the-loop approach to provide full-fledged services in real-time. We’re experiencing rapid growth in both client base and team, which now comprises around 500 people across our offices worldwide. As we continue to scale, we’re looking for more bright minds who are excited to make a real impact by solving complex problems. What to expect: Complete at least 15 UFS per month. Ensure high-quality and accurate reports for all assigned client",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
     },
     {
       "id": "him:https://himalayas.app/companies/refold-ai/jobs/strategic-finance-associate-4215493913",
@@ -1002,6 +978,31 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/mm-enterprises/jobs/accounting-assistant",
+      "title": "Accounting Assistant",
+      "company": "MM Enterprises",
+      "location": "Remote · India eligible",
+      "date": "2026-11-19",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 42,
+      "url": "https://himalayas.app/companies/mm-enterprises/jobs/accounting-assistant?utm_source=api",
+      "skills": [
+        "Excel",
+        "Reconciliation",
+        "Accounts payable",
+        "Audit",
+        "Payroll"
+      ],
+      "summary": "We’re looking for an Accounts Assistant to take full responsibility for all bank and Inter-company reconciliations within the AGS EMEA Group. You will be an ambitious individual with a desire to start your career in a high performing corporate finance department. Responsibilities: To complete weekly bank reconciliations for designated AGS EMEA entities in various currencies. To ensure all reconciling items are investigated fully and cleared before current month end or detailed explanation on why outstanding provided for month end reconciliation. With the help and assistance of Senior Accountants to continually try to improve processes and tighten controls. To take responsible to follow up on any open items either with various teams includin",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "him:https://himalayas.app/companies/altisource/jobs/analyst-accounts-payable",
       "title": "Analyst, Accounts Payable",
       "company": "Altisource",
@@ -1192,7 +1193,7 @@
     {
       "source": "Himalayas/accounting/p1",
       "status": "ok",
-      "matches": 10
+      "matches": 9
     },
     {
       "source": "Himalayas/accounting/p2",
@@ -1212,7 +1213,7 @@
     {
       "source": "Himalayas/accounts payable/p2",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Himalayas/accounts payable/p3",
@@ -1227,7 +1228,7 @@
     {
       "source": "Himalayas/financial analyst/p2",
       "status": "ok",
-      "matches": 4
+      "matches": 5
     },
     {
       "source": "Himalayas/financial analyst/p3",
@@ -1247,12 +1248,12 @@
     {
       "source": "Himalayas/audit/p3",
       "status": "ok",
-      "matches": 4
+      "matches": 5
     },
     {
       "source": "Himalayas/bookkeeper/p1",
       "status": "ok",
-      "matches": 4
+      "matches": 3
     },
     {
       "source": "Himalayas/bookkeeper/p2",
@@ -1262,7 +1263,7 @@
     {
       "source": "Himalayas/tax/p1",
       "status": "ok",
-      "matches": 8
+      "matches": 7
     },
     {
       "source": "Himalayas/tax/p2",
