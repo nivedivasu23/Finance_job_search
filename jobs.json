@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T01:57:22.594810+00:00",
+  "updated_at": "2026-12-30T09:27:27.456093+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 43,
+  "total": 42,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
@@ -108,6 +108,27 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/arabic-finance-expert-mcqa-specialist",
+      "title": "Arabic Finance Expert - MCQA Specialist",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Finance Analyst / FP&A",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 66,
+      "url": "https://himalayas.app/companies/mercor/jobs/arabic-finance-expert-mcqa-specialist?utm_source=api",
+      "skills": [
+        "Accounting"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Arabic Finance Type: Contract Compensation: $24–$30/hour Location: Remote Role Responsibilities Write original multiple-choice questions on accounting , auditing , and tax in Arabic for an AI evaluation dataset . Draft exam-style questions from your professional expertise, each with ten answer options and a worked solution. Ensure high-quality content that strengthens reasoning and rigor in AI model outputs . Work independently and asynchronously to meet deadlines while ma",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-expert-cpa-required",
       "title": "Accounting Expert - CPA Required",
       "company": "Mercor",
@@ -125,27 +146,6 @@
         "IFRS"
       ],
       "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Accounting Expert Type: Contract Compensation: $85/hour Location: Remote Commitment: 10–20 hours/week Role Responsibilities Evaluate and compare AI-generated responses to accounting prompts, ensuring alignment with professional standards. Analyze model reasoning and thought processes to inform judgment and decision-making. Clearly explain output superiority, citing correctness, standards compliance ( GAAP/IFRS ), and reasoning quality. Provide written feedback to the research team to impro",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/arabic-finance-expert-mcqa-specialist",
-      "title": "Arabic Finance Expert - MCQA Specialist",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-01",
-      "type": "Finance Analyst / FP&A",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/mercor/jobs/arabic-finance-expert-mcqa-specialist?utm_source=api",
-      "skills": [
-        "Accounting"
-      ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Arabic Finance Type: Contract Compensation: $24–$30/hour Location: Remote Role Responsibilities Write original multiple-choice questions on accounting , auditing , and tax in Arabic for an AI evaluation dataset . Draft exam-style questions from your professional expertise, each with ten answer options and a worked solution. Ensure high-quality content that strengthens reasoning and rigor in AI model outputs . Work independently and asynchronously to meet deadlines while ma",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -582,31 +582,6 @@
         "Financial statements"
       ],
       "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/rebootmonkey/jobs/finance-and-admin-assistant-remote",
-      "title": "Finance and Admin Assistant — Remote",
-      "company": "Rebootmonkey",
-      "location": "Remote · India eligible",
-      "date": "2026-12-24",
-      "type": "Finance Analyst / FP&A",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 54,
-      "url": "https://himalayas.app/companies/rebootmonkey/jobs/finance-and-admin-assistant-remote?utm_source=api",
-      "skills": [
-        "Excel",
-        "Accounting",
-        "Financial reporting",
-        "Accounts payable",
-        "Accounts receivable"
-      ],
-      "summary": "Company Overview Reboot Monkey is a global datacenter services provider headquartered in Haarlem, Netherlands, operating 24 green-powered facilities across 6 continents. We deliver colocation, IP transit, smart hands, remote hands, and managed datacenter services to clients worldwide. We're a lean, remote-first team building the infrastructure backbone of the internet. About the Role This is a hands-on finance and administration role. No managing large teams, no strategic CFO work — accurate, timely bookkeeping, invoice processing, vendor payments, and monthly financial reporting. Right now the CEO handles the company's financial administration on top of everything else. That is not sustainable. You take ownership of the financial operation",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -1169,7 +1144,7 @@
     {
       "source": "Himalayas/finance/p3",
       "status": "ok",
-      "matches": 4
+      "matches": 5
     },
     {
       "source": "Himalayas/accounting/p1",
@@ -1199,7 +1174,7 @@
     {
       "source": "Himalayas/accounts payable/p3",
       "status": "ok",
-      "matches": 6
+      "matches": 5
     },
     {
       "source": "Himalayas/financial analyst/p1",
@@ -1234,7 +1209,7 @@
     {
       "source": "Himalayas/bookkeeper/p1",
       "status": "ok",
-      "matches": 3
+      "matches": 2
     },
     {
       "source": "Himalayas/bookkeeper/p2",
