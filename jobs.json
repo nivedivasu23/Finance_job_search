@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T21:16:12.248192+00:00",
+  "updated_at": "2026-12-30T01:57:22.594810+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 42,
+  "total": 43,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
@@ -62,6 +62,33 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/sage/jobs/accounts-payable-executive-finance",
+      "title": "Accounts Payable Executive – Finance",
+      "company": "Sage",
+      "location": "Remote · India eligible",
+      "date": "2026-12-29",
+      "type": "Finance Analyst / FP&A",
+      "level": "0–2 years",
+      "experience": "Minimum 1 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 72,
+      "url": "https://himalayas.app/companies/sage/jobs/accounts-payable-executive-finance?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Reconciliation",
+        "Financial reporting",
+        "Accounts payable",
+        "IFRS",
+        "ERP"
+      ],
+      "summary": "The Accounts Payable Executive – Finance role is part of Sage ’s Global Services Finance Accounts Payable Team . The team is responsible for supporting the wider Finance function by ensuring the accurate processing of supplier invoices, timely payments, and effective management of accounts payable activities. The role plays a critical part in maintaining strong supplier relationships, ensuring compliance with internal controls, and supporting the organization’s financial operations through efficient and accurate transaction processing. Key Responsibilities Execute and support established Accounts Payable processes, controls, and procedures to ensure compliance with company policies and financial standards. Accurately process supplier invoic",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "gh:groww:5000706101",
       "title": "Finance Content Creator",
       "company": "groww",
@@ -78,32 +105,6 @@
       "source": "Greenhouse",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Bengaluru",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/unity/jobs/payroll-accountant",
-      "title": "Payroll Accountant",
-      "company": "Unity",
-      "location": "Remote · India eligible",
-      "date": "2026-11-29",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/unity/jobs/payroll-accountant?utm_source=api",
-      "skills": [
-        "Excel",
-        "SAP",
-        "Accounting",
-        "Financial reporting",
-        "Payroll",
-        "QuickBooks"
-      ],
-      "summary": "The opportunity We are seeking a detail-oriented and experienced Payroll Accountant to join our finance team. The ideal candidate will be responsible for managing the accounting and financial aspects of payroll, including ensuring accurate payroll entries, reconciliationsThis role focuses on the accounting and financial reporting related to payroll rather than the actual processing of payroll. A strong understanding of payroll accounting, tax regulations, and financial systems is essential. What you’ll be doing Record and reconcile payroll transactions in the general ledger, ensuring accuracy and compliance with accounting standards. Prepare payroll-related journal entries, including salary expenses, payroll taxes, benefits, and other deduc",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
       "match_group": "Possible matches"
     },
     {
@@ -434,6 +435,32 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/unity/jobs/payroll-accountant",
+      "title": "Payroll Accountant",
+      "company": "Unity",
+      "location": "Remote · India eligible",
+      "date": "2026-11-29",
+      "type": "Accounting / AP-AR",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 60,
+      "url": "https://himalayas.app/companies/unity/jobs/payroll-accountant?utm_source=api",
+      "skills": [
+        "Excel",
+        "SAP",
+        "Accounting",
+        "Financial reporting",
+        "Payroll",
+        "QuickBooks"
+      ],
+      "summary": "The opportunity We are seeking a detail-oriented and experienced Payroll Accountant to join our finance team. The ideal candidate will be responsible for managing the accounting and financial aspects of payroll, including ensuring accurate payroll entries, reconciliationsThis role focuses on the accounting and financial reporting related to payroll rather than the actual processing of payroll. A strong understanding of payroll accounting, tax regulations, and financial systems is essential. What you’ll be doing Record and reconcile payroll transactions in the general ledger, ensuring accuracy and compliance with accounting standards. Prepare payroll-related journal entries, including salary expenses, payroll taxes, benefits, and other deduc",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "ashby:airwallex:75e41d12-4ede-4da2-9c75-40fe7712b006",
       "title": "Account Executive, AMER Region",
       "company": "airwallex",
@@ -450,29 +477,6 @@
       "source": "Ashby",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Bengaluru",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/wwf-international/jobs/specialist-financial-operations-accounting-wwf-international",
-      "title": "Specialist, Financial & Operations Accounting - WWF International",
-      "company": "WWF International",
-      "location": "Remote · India eligible",
-      "date": "2026-12-22",
-      "type": "Finance Analyst / FP&A",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 54,
-      "url": "https://himalayas.app/companies/wwf-international/jobs/specialist-financial-operations-accounting-wwf-international?utm_source=api",
-      "skills": [
-        "Accounting",
-        "Financial reporting",
-        "Audit"
-      ],
-      "summary": "CONTRACT TERM: FIXED TERM 18 MONTHS (WITH POSSIBILITY OF ANOTHER 6 MONTHS EXTENSION) PREFERRED LOCATION: ASIA PACIFIC REGION / AFRICA REGION Please note that recruitment for this vacancy is managed exclusively by WWF International . Due to the high volume of applications we receive, we may not be able to respond to individual enquiries or provide updates on application status. We kindly ask candidates not to contact local WWF offices regarding this position and to await communication from our recruitment team. 1 MISSION OF THE DEPARTMENT Enabling WWF mission delivery through the continuous pursuit of the optimum balance between efficiency and effectiveness with respect to internal systems, tools, and processes. This will be achieved via the",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
       "match_group": "Possible matches"
     },
     {
@@ -932,6 +936,29 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/wwf-international/jobs/specialist-financial-operations-accounting-wwf-international",
+      "title": "Specialist, Financial & Operations Accounting - WWF International",
+      "company": "WWF International",
+      "location": "Remote · India eligible",
+      "date": "2026-12-22",
+      "type": "Finance Analyst / FP&A",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 48,
+      "url": "https://himalayas.app/companies/wwf-international/jobs/specialist-financial-operations-accounting-wwf-international?utm_source=api",
+      "skills": [
+        "Accounting",
+        "Financial reporting",
+        "Audit"
+      ],
+      "summary": "CONTRACT TERM: FIXED TERM 18 MONTHS (WITH POSSIBILITY OF ANOTHER 6 MONTHS EXTENSION) PREFERRED LOCATION: ASIA PACIFIC REGION / AFRICA REGION Please note that recruitment for this vacancy is managed exclusively by WWF International . Due to the high volume of applications we receive, we may not be able to respond to individual enquiries or provide updates on application status. We kindly ask candidates not to contact local WWF offices regarding this position and to await communication from our recruitment team. 1 MISSION OF THE DEPARTMENT Enabling WWF mission delivery through the continuous pursuit of the optimum balance between efficiency and effectiveness with respect to internal systems, tools, and processes. This will be achieved via the",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "him:https://himalayas.app/companies/mm-enterprises/jobs/accounting-assistant",
       "title": "Accounting Assistant",
       "company": "MM Enterprises",
@@ -1167,12 +1194,12 @@
     {
       "source": "Himalayas/accounts payable/p2",
       "status": "ok",
-      "matches": 3
+      "matches": 2
     },
     {
       "source": "Himalayas/accounts payable/p3",
       "status": "ok",
-      "matches": 4
+      "matches": 6
     },
     {
       "source": "Himalayas/financial analyst/p1",
@@ -1217,7 +1244,7 @@
     {
       "source": "Himalayas/tax/p1",
       "status": "ok",
-      "matches": 7
+      "matches": 8
     },
     {
       "source": "Himalayas/tax/p2",
@@ -1227,7 +1254,7 @@
     {
       "source": "Himalayas/tax/p3",
       "status": "ok",
-      "matches": 5
+      "matches": 4
     },
     {
       "source": "Remotive/global",
