@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:42:36.479350+00:00",
+  "updated_at": "2026-12-31T06:40:08.096748+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 39,
   "jobs": [
@@ -29,37 +29,6 @@
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
       "match_group": "Best matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/refold-ai/jobs/strategic-finance-associate-4215493913",
-      "title": "Strategic Finance Associate",
-      "company": "Refold AI",
-      "location": "Remote · India eligible",
-      "date": "2026-12-23",
-      "type": "Finance Analyst / FP&A",
-      "level": "0–2 years",
-      "experience": "Minimum 1 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 72,
-      "url": "https://himalayas.app/companies/refold-ai/jobs/strategic-finance-associate-4215493913?utm_source=api",
-      "skills": [
-        "Excel",
-        "GST",
-        "TDS",
-        "Accounting",
-        "Financial reporting",
-        "Accounts payable",
-        "Accounts receivable",
-        "Audit",
-        "ERP",
-        "MIS",
-        "Financial statements"
-      ],
-      "summary": "About Refold AI Refold AI is the AI integration platform built for agents, made for modern SaaS companies that need to ship enterprise integrations at scale. We're reimagining integrations with AI agents that work like business consultants and integration engineers, building them 10x faster, in hours instead of days. The payoff: integrations stop being a bottleneck that costs you deals and burns margin, and become a growth engine. You win the enterprise deals that hinge on them, onboard faster, and scale without an army of consultants. We've grown rapidly, reaching seven-figure ARR and 30+ paying customers, powering the product and professional services teams at modern SaaS companies, from Incorta, Kantata, and Coupa to Highradius, Naehas, ",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
     },
     {
       "id": "him:https://himalayas.app/companies/sage/jobs/accounts-payable-executive-finance",
@@ -322,6 +291,37 @@
         "Payroll"
       ],
       "summary": "This is a remote position. We are seeking a detail-oriented and proactive Accountant to manage our financial operations, ensure compliance with statutory requirements, and support the business in making data-driven financial decisions. This role will involve end-to-end accounting responsibilities with a focus on Zoho Books, taxation, payroll, and reconciliation, tailored to the needs of a manufacturing environment. Key Responsibilities Zoho Books Management – Maintain and update all financial records in Zoho Books, ensuring accuracy and timely reporting. Expense Management & Bookkeeping – Track, record, and classify expenses with complete supporting documentation. Payroll Management & Processing – Manage monthly payroll, including statutory",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/refold-ai/jobs/strategic-finance-associate-4215493913",
+      "title": "Strategic Finance Associate",
+      "company": "Refold AI",
+      "location": "Remote · India eligible",
+      "date": "2026-12-23",
+      "type": "Finance Analyst / FP&A",
+      "level": "0–2 years",
+      "experience": "Minimum 1 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 66,
+      "url": "https://himalayas.app/companies/refold-ai/jobs/strategic-finance-associate-4215493913?utm_source=api",
+      "skills": [
+        "Excel",
+        "GST",
+        "TDS",
+        "Accounting",
+        "Financial reporting",
+        "Accounts payable",
+        "Accounts receivable",
+        "Audit",
+        "ERP",
+        "MIS",
+        "Financial statements"
+      ],
+      "summary": "About Refold AI Refold AI is the AI integration platform built for agents, made for modern SaaS companies that need to ship enterprise integrations at scale. We're reimagining integrations with AI agents that work like business consultants and integration engineers, building them 10x faster, in hours instead of days. The payoff: integrations stop being a bottleneck that costs you deals and burns margin, and become a growth engine. You win the enterprise deals that hinge on them, onboard faster, and scale without an army of consultants. We've grown rapidly, reaching seven-figure ARR and 30+ paying customers, powering the product and professional services teams at modern SaaS companies, from Incorta, Kantata, and Coupa to Highradius, Naehas, ",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -923,11 +923,11 @@
       "match_group": "Possible matches"
     }
   ],
-  "sources_checked": 44,
+  "sources_checked": 45,
   "source_summary": {
     "configured": 52,
-    "successful": 44,
-    "failed": 8,
+    "successful": 45,
+    "failed": 7,
     "with_matches": 20
   },
   "sources": [
@@ -983,9 +983,8 @@
     },
     {
       "source": "lever/meesho",
-      "status": "failed",
-      "matches": 0,
-      "error": "HTTP Error 502: Bad Gateway"
+      "status": "ok",
+      "matches": 0
     },
     {
       "source": "lever/porter",
@@ -1097,12 +1096,12 @@
     {
       "source": "Himalayas/accounting/p2",
       "status": "ok",
-      "matches": 5
+      "matches": 4
     },
     {
       "source": "Himalayas/accounting/p3",
       "status": "ok",
-      "matches": 6
+      "matches": 7
     },
     {
       "source": "Himalayas/accounts payable/p1",
@@ -1112,7 +1111,7 @@
     {
       "source": "Himalayas/accounts payable/p2",
       "status": "ok",
-      "matches": 3
+      "matches": 2
     },
     {
       "source": "Himalayas/accounts payable/p3",
@@ -1201,7 +1200,6 @@
     }
   ],
   "source_errors": [
-    "lever/meesho: HTTP Error 502: Bad Gateway",
     "lever/wise: HTTP Error 404: Not Found",
     "lever/brex: HTTP Error 404: Not Found",
     "lever/airwallex: HTTP Error 404: Not Found",
