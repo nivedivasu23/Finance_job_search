@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T02:49:04.045515+00:00",
+  "updated_at": "2027-01-01T11:17:59.546857+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
-  "total": 39,
+  "total": 38,
   "jobs": [
     {
       "id": "him:https://himalayas.app/companies/sprinto/jobs/finance-intern-remote",
@@ -74,25 +74,6 @@
       "source": "Greenhouse",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Bengaluru",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/finance-expert-hedge-fund-specialist",
-      "title": "Finance Expert - Hedge Fund Specialist",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-02",
-      "type": "Finance Analyst / FP&A",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/mercor/jobs/finance-expert-hedge-fund-specialist?utm_source=api",
-      "skills": [],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Mandarin Finance Professional Type: Contract Compensation: $80/hour Location: Remote Duration: Minimum four weeks Commitment: 10+ hours/week Role Responsibilities Evaluate financial models and strategies for accuracy and effectiveness. Review and provide insights on AI-generated financial content . Collaborate with AI research teams to improve model outputs. Develop benchmarks for assessing financial data and solutions. Work independently and asynchronously to meet deadlines and project go",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
       "match_group": "Possible matches"
     },
     {
@@ -1097,12 +1078,12 @@
     {
       "source": "Himalayas/accounting/p2",
       "status": "ok",
-      "matches": 4
+      "matches": 3
     },
     {
       "source": "Himalayas/accounting/p3",
       "status": "ok",
-      "matches": 6
+      "matches": 7
     },
     {
       "source": "Himalayas/accounts payable/p1",
@@ -1127,7 +1108,7 @@
     {
       "source": "Himalayas/financial analyst/p2",
       "status": "ok",
-      "matches": 6
+      "matches": 5
     },
     {
       "source": "Himalayas/financial analyst/p3",
@@ -1147,7 +1128,7 @@
     {
       "source": "Himalayas/audit/p3",
       "status": "ok",
-      "matches": 6
+      "matches": 5
     },
     {
       "source": "Himalayas/bookkeeper/p1",
