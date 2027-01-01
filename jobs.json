@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:17:59.546857+00:00",
+  "updated_at": "2027-01-01T19:57:25.727730+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 38,
   "jobs": [
@@ -905,11 +905,11 @@
       "match_group": "Possible matches"
     }
   ],
-  "sources_checked": 45,
+  "sources_checked": 44,
   "source_summary": {
     "configured": 52,
-    "successful": 45,
-    "failed": 7,
+    "successful": 44,
+    "failed": 8,
     "with_matches": 21
   },
   "sources": [
@@ -955,8 +955,9 @@
     },
     {
       "source": "lever/freshworks",
-      "status": "ok",
-      "matches": 0
+      "status": "failed",
+      "matches": 0,
+      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "source": "lever/cred",
@@ -1123,7 +1124,7 @@
     {
       "source": "Himalayas/audit/p2",
       "status": "ok",
-      "matches": 5
+      "matches": 4
     },
     {
       "source": "Himalayas/audit/p3",
@@ -1182,6 +1183,7 @@
     }
   ],
   "source_errors": [
+    "lever/freshworks: HTTP Error 502: Bad Gateway",
     "lever/wise: HTTP Error 404: Not Found",
     "lever/brex: HTTP Error 404: Not Found",
     "lever/airwallex: HTTP Error 404: Not Found",
