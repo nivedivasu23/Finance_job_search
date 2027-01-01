@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:54:33.943223+00:00",
+  "updated_at": "2027-01-01T02:49:04.045515+00:00",
   "source": "Public employer feeds, Himalayas, Remotive and Jobicy",
   "total": 39,
   "jobs": [
@@ -74,115 +74,6 @@
       "source": "Greenhouse",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Bengaluru",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/arabic-finance-expert-mcqa-specialist",
-      "title": "Arabic Finance Expert - MCQA Specialist",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-01",
-      "type": "Finance Analyst / FP&A",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/mercor/jobs/arabic-finance-expert-mcqa-specialist?utm_source=api",
-      "skills": [
-        "Accounting"
-      ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Arabic Finance Type: Contract Compensation: $24–$30/hour Location: Remote Role Responsibilities Write original multiple-choice questions on accounting , auditing , and tax in Arabic for an AI evaluation dataset . Draft exam-style questions from your professional expertise, each with ten answer options and a worked solution. Ensure high-quality content that strengthens reasoning and rigor in AI model outputs . Work independently and asynchronously to meet deadlines while ma",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-expert-cpa-required",
-      "title": "Accounting Expert - CPA Required",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-01",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/mercor/jobs/accounting-expert-cpa-required?utm_source=api",
-      "skills": [
-        "Accounting",
-        "Audit",
-        "IFRS"
-      ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Accounting Expert Type: Contract Compensation: $85/hour Location: Remote Commitment: 10–20 hours/week Role Responsibilities Evaluate and compare AI-generated responses to accounting prompts, ensuring alignment with professional standards. Analyze model reasoning and thought processes to inform judgment and decision-making. Clearly explain output superiority, citing correctness, standards compliance ( GAAP/IFRS ), and reasoning quality. Provide written feedback to the research team to impro",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-expert-cpa-required-ai-trainer",
-      "title": "Accounting Expert - CPA Required - AI Trainer",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-01",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/mercor/jobs/accounting-expert-cpa-required-ai-trainer?utm_source=api",
-      "skills": [
-        "Accounting",
-        "Audit",
-        "IFRS"
-      ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Accounting Expert Type: Contract Compensation: $85/hour Location: Remote Commitment: 10–20 hours/week Role Responsibilities Evaluate and compare AI-generated responses to accounting prompts to determine the superior output. Analyze model reasoning and thought processes using provided input files to inform judgments. Clearly explain output superiority, citing correctness, standards compliance ( GAAP/IFRS ), and reasoning quality. Provide written feedback to the research team to improve mode",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-48-hr",
-      "title": "Accounting Specialist - Fully Remote | Upto $48/hr",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-01",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-48-hr?utm_source=api",
-      "skills": [
-        "Accounting"
-      ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Chinese (Traditional) Finance Type: Contract Compensation: $40–$49/hour Location: Remote Role Responsibilities Write original multiple-choice questions on Taiwanese or Hong Kong accounting, auditing, and tax in Chinese (Traditional) . Draft exam-style questions with ten answer options and a worked solution. Utilize your professional expertise to ensure high-quality content. Work independently and asynchronously with flexible hours to meet deadlines. Qualifications Must-Hav",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-29-hr",
-      "title": "Accounting Specialist - Fully Remote | Upto $29/hr",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-01",
-      "type": "Accounting / AP-AR",
-      "level": "0–2 years",
-      "experience": "Minimum 2 years mentioned",
-      "fresher_confirmed": false,
-      "fit_score": 66,
-      "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-29-hr?utm_source=api",
-      "skills": [
-        "Accounting"
-      ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Arabic Finance Type: Contract Compensation: $24–$30/hour Location: Remote Role Responsibilities Write original multiple-choice questions on accounting , auditing , and tax in Arabic for an AI evaluation dataset . Draft exam-style questions from professional expertise, each with ten answer options and a worked solution. Work independently with flexible hours to meet deadlines and improve AI model performance . Qualifications Must-Have Master's or higher in finance , account",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
       "match_group": "Possible matches"
     },
     {
@@ -442,6 +333,92 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/arabic-finance-expert-mcqa-specialist",
+      "title": "Arabic Finance Expert - MCQA Specialist",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Finance Analyst / FP&A",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 60,
+      "url": "https://himalayas.app/companies/mercor/jobs/arabic-finance-expert-mcqa-specialist?utm_source=api",
+      "skills": [
+        "Accounting"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Arabic Finance Type: Contract Compensation: $24–$30/hour Location: Remote Role Responsibilities Write original multiple-choice questions on accounting , auditing , and tax in Arabic for an AI evaluation dataset . Draft exam-style questions from your professional expertise, each with ten answer options and a worked solution. Ensure high-quality content that strengthens reasoning and rigor in AI model outputs . Work independently and asynchronously to meet deadlines while ma",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-expert-cpa-required-ai-trainer",
+      "title": "Accounting Expert - CPA Required - AI Trainer",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Accounting / AP-AR",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 60,
+      "url": "https://himalayas.app/companies/mercor/jobs/accounting-expert-cpa-required-ai-trainer?utm_source=api",
+      "skills": [
+        "Accounting",
+        "Audit",
+        "IFRS"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Accounting Expert Type: Contract Compensation: $85/hour Location: Remote Commitment: 10–20 hours/week Role Responsibilities Evaluate and compare AI-generated responses to accounting prompts to determine the superior output. Analyze model reasoning and thought processes using provided input files to inform judgments. Clearly explain output superiority, citing correctness, standards compliance ( GAAP/IFRS ), and reasoning quality. Provide written feedback to the research team to improve mode",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-48-hr",
+      "title": "Accounting Specialist - Fully Remote | Upto $48/hr",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Accounting / AP-AR",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 60,
+      "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-48-hr?utm_source=api",
+      "skills": [
+        "Accounting"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Chinese (Traditional) Finance Type: Contract Compensation: $40–$49/hour Location: Remote Role Responsibilities Write original multiple-choice questions on Taiwanese or Hong Kong accounting, auditing, and tax in Chinese (Traditional) . Draft exam-style questions with ten answer options and a worked solution. Utilize your professional expertise to ensure high-quality content. Work independently and asynchronously with flexible hours to meet deadlines. Qualifications Must-Hav",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-29-hr",
+      "title": "Accounting Specialist - Fully Remote | Upto $29/hr",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Accounting / AP-AR",
+      "level": "0–2 years",
+      "experience": "Minimum 2 years mentioned",
+      "fresher_confirmed": false,
+      "fit_score": 60,
+      "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-29-hr?utm_source=api",
+      "skills": [
+        "Accounting"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Moonlight MCQA - Arabic Finance Type: Contract Compensation: $24–$30/hour Location: Remote Role Responsibilities Write original multiple-choice questions on accounting , auditing , and tax in Arabic for an AI evaluation dataset . Draft exam-style questions from professional expertise, each with ten answer options and a worked solution. Work independently with flexible hours to meet deadlines and improve AI model performance . Qualifications Must-Have Master's or higher in finance , account",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "ashby:airwallex:75e41d12-4ede-4da2-9c75-40fe7712b006",
       "title": "Account Executive, AMER Region",
       "company": "airwallex",
@@ -458,114 +435,6 @@
       "source": "Ashby",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Bengaluru",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/volga-partners/jobs/telugu-tax-accounting-auditing-specialist-sme-ai-evaluator",
-      "title": "Telugu | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
-      "company": "Volga Partners",
-      "location": "Remote · India eligible",
-      "date": "2026-12-24",
-      "type": "Accounting / AP-AR",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 54,
-      "url": "https://himalayas.app/companies/volga-partners/jobs/telugu-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
-      "skills": [
-        "Excel",
-        "Accounting",
-        "Reconciliation",
-        "Financial reporting",
-        "Audit",
-        "ERP",
-        "Financial statements"
-      ],
-      "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/volga-partners/jobs/tamil-tax-accounting-auditing-specialist-sme-ai-evaluator",
-      "title": "Tamil | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
-      "company": "Volga Partners",
-      "location": "Remote · India eligible",
-      "date": "2026-12-24",
-      "type": "Accounting / AP-AR",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 54,
-      "url": "https://himalayas.app/companies/volga-partners/jobs/tamil-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
-      "skills": [
-        "Excel",
-        "Accounting",
-        "Reconciliation",
-        "Financial reporting",
-        "Audit",
-        "ERP",
-        "Financial statements"
-      ],
-      "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/volga-partners/jobs/hindi-tax-accounting-auditing-specialist-sme-ai-evaluator",
-      "title": "Hindi | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
-      "company": "Volga Partners",
-      "location": "Remote · India eligible",
-      "date": "2026-12-24",
-      "type": "Accounting / AP-AR",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 54,
-      "url": "https://himalayas.app/companies/volga-partners/jobs/hindi-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
-      "skills": [
-        "Excel",
-        "Accounting",
-        "Reconciliation",
-        "Financial reporting",
-        "Audit",
-        "ERP",
-        "Financial statements"
-      ],
-      "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/volga-partners/jobs/marathi-tax-accounting-auditing-specialist-sme-ai-evaluator",
-      "title": "Marathi | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
-      "company": "Volga Partners",
-      "location": "Remote · India eligible",
-      "date": "2026-12-24",
-      "type": "Accounting / AP-AR",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 54,
-      "url": "https://himalayas.app/companies/volga-partners/jobs/marathi-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
-      "skills": [
-        "Excel",
-        "Accounting",
-        "Reconciliation",
-        "Financial reporting",
-        "Audit",
-        "ERP",
-        "Financial statements"
-      ],
-      "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
       "match_group": "Possible matches"
     },
     {
@@ -642,66 +511,24 @@
       "match_group": "Possible matches"
     },
     {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/finance-expert-spanish-specialist",
-      "title": "Finance Expert - Spanish Specialist",
-      "company": "Mercor",
+      "id": "him:https://himalayas.app/companies/menafoods/jobs/accountant-and-data-entry-specialist",
+      "title": "Accountant and Data Entry Specialist",
+      "company": "MENAFoods",
       "location": "Remote · India eligible",
-      "date": "2026-12-01",
-      "type": "Finance Analyst / FP&A",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 48,
-      "url": "https://himalayas.app/companies/mercor/jobs/finance-expert-spanish-specialist?utm_source=api",
-      "skills": [
-        "Audit",
-        "IFRS"
-      ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Finance Expert, Spanish (Spain) - AI Training Type: Contract Compensation: $65/hour Location: Remote Duration: Oct 23 to Nov 19 Commitment: 21 hours/week Role Responsibilities Develop comprehensive workspaces and files to simulate real-world finance tasks in Spain. Write detailed prompts and create grading rubrics for evaluating AI agents in finance. Evaluate the accuracy and depth of AI-generated content in finance to strengthen reasoning and rigor in model outputs . Collaborate with subj",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-expert-workflow-specialist",
-      "title": "Accounting Expert - Workflow Specialist",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-01",
+      "date": "2026-12-31",
       "type": "Accounting / AP-AR",
       "level": "Experience unconfirmed",
       "experience": "Not stated; verify with employer",
       "fresher_confirmed": false,
-      "fit_score": 48,
-      "url": "https://himalayas.app/companies/mercor/jobs/accounting-expert-workflow-specialist?utm_source=api",
+      "fit_score": 54,
+      "url": "https://himalayas.app/companies/menafoods/jobs/accountant-and-data-entry-specialist?utm_source=api",
       "skills": [
+        "Excel",
         "Accounting",
-        "Audit"
+        "Accounts payable",
+        "Accounts receivable"
       ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Accounting Domain Intake — Shape Upcoming Accounting Engagements Type: Contract Compensation: $700 per task Location: Remote Role Responsibilities Complete a ~30-minute written intake about your accounting practice. Describe day-to-day workflows, time allocation, and core role workflows. Explain insider perspectives on field divisions, not textbook ones. Share \"invisible\" work aspects often missed by outsiders. Provide detailed and specific responses; accuracy matters more than polish. Qua",
-      "source": "Himalayas",
-      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
-      "work_mode": "Remote · India eligible",
-      "match_group": "Possible matches"
-    },
-    {
-      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-workflow-analyst",
-      "title": "Accounting Specialist - Workflow Analyst",
-      "company": "Mercor",
-      "location": "Remote · India eligible",
-      "date": "2026-12-01",
-      "type": "Accounting / AP-AR",
-      "level": "Experience unconfirmed",
-      "experience": "Not stated; verify with employer",
-      "fresher_confirmed": false,
-      "fit_score": 48,
-      "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-workflow-analyst?utm_source=api",
-      "skills": [
-        "Accounting",
-        "Audit"
-      ],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Accounting Domain Intake — Shape Upcoming Accounting Engagements Type: Contract Compensation: $700 per task Location: Remote Role Responsibilities Complete a ~30-minute written intake about your accounting practice. Describe your day-to-day workflows, time allocation, and core role workflows. Explain the insider divisions of the accounting field, beyond textbook descriptions. Share the \"invisible\" aspects of your work often missed by outsiders. Provide detailed and specific responses; deta",
+      "summary": "This is a remote position. About MENAFoods MENAFoods is a leading on-demand grocery delivery service, revolutionizing the industry with its commitment to providing convenient and efficient shopping experiences. As our company continues to expand, we are seeking a dedicated and detail-oriented Accountant and Data Entry Specialist to join our remote team. Responsibilities 1. F inancial Record Management: Maintain and update financial records, including accounts payable, accounts receivable, and general ledger entries, ensuring accuracy and completeness. 2. Data Entry: Accurately enter financial data into our systems, adhering to established procedures and timelines. 3. Financial Analysis: Assist in preparing financial reports and analysis as ",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -876,6 +703,114 @@
       "match_group": "Possible matches"
     },
     {
+      "id": "him:https://himalayas.app/companies/volga-partners/jobs/telugu-tax-accounting-auditing-specialist-sme-ai-evaluator",
+      "title": "Telugu | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+      "company": "Volga Partners",
+      "location": "Remote · India eligible",
+      "date": "2026-12-24",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 48,
+      "url": "https://himalayas.app/companies/volga-partners/jobs/telugu-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Reconciliation",
+        "Financial reporting",
+        "Audit",
+        "ERP",
+        "Financial statements"
+      ],
+      "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/volga-partners/jobs/tamil-tax-accounting-auditing-specialist-sme-ai-evaluator",
+      "title": "Tamil | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+      "company": "Volga Partners",
+      "location": "Remote · India eligible",
+      "date": "2026-12-24",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 48,
+      "url": "https://himalayas.app/companies/volga-partners/jobs/tamil-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Reconciliation",
+        "Financial reporting",
+        "Audit",
+        "ERP",
+        "Financial statements"
+      ],
+      "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/volga-partners/jobs/hindi-tax-accounting-auditing-specialist-sme-ai-evaluator",
+      "title": "Hindi | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+      "company": "Volga Partners",
+      "location": "Remote · India eligible",
+      "date": "2026-12-24",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 48,
+      "url": "https://himalayas.app/companies/volga-partners/jobs/hindi-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Reconciliation",
+        "Financial reporting",
+        "Audit",
+        "ERP",
+        "Financial statements"
+      ],
+      "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/volga-partners/jobs/marathi-tax-accounting-auditing-specialist-sme-ai-evaluator",
+      "title": "Marathi | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+      "company": "Volga Partners",
+      "location": "Remote · India eligible",
+      "date": "2026-12-24",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 48,
+      "url": "https://himalayas.app/companies/volga-partners/jobs/marathi-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Reconciliation",
+        "Financial reporting",
+        "Audit",
+        "ERP",
+        "Financial statements"
+      ],
+      "summary": "About the Opportunity Volga Partners is seeking highly qualified Tax, Accounting, and Audit professionals with specialized knowledge of the associated country's taxation system, accounting standards, financial reporting requirements, and auditing practices to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting Subject Matter Experts (SMEs) with relevant educational backgrounds and/or professional experience in the associated country to review specialized financial content, validate tax calculations, assess accounting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the associated country's regulatory and professional frame",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
       "id": "him:https://himalayas.app/companies/mm-enterprises/jobs/accounting-assistant",
       "title": "Accounting Assistant",
       "company": "MM Enterprises",
@@ -917,6 +852,72 @@
         "Audit"
       ],
       "summary": "· Receiving and verifying invoices from vendors and suppliers. · Understand India vendor withholding Tax percentage and deductions. . Processing payments to vendors as per company policies. · Reconciling payable reports each month to confirm that all amounts paid were accurate · Solving payment or invoice discrepancies and documentation. · Experience on preparing monthly/annual schedules to Balance sheet. · Able to manage the Internal/External/Sox Audit. B. Com/MBA- Finance with 2 or more Years of Experience in Accounts Payable. WORKING AT ALTISOURCE ADVANTAGES Prosperity Competitive salary based on your experience and skills – we believe the top talent deserves the top rupee Good Health Comprehensive insurance plans ;- Medical insurance fo",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/finance-expert-spanish-specialist",
+      "title": "Finance Expert - Spanish Specialist",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Finance Analyst / FP&A",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 42,
+      "url": "https://himalayas.app/companies/mercor/jobs/finance-expert-spanish-specialist?utm_source=api",
+      "skills": [
+        "Audit",
+        "IFRS"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Finance Expert, Spanish (Spain) - AI Training Type: Contract Compensation: $65/hour Location: Remote Duration: Oct 23 to Nov 19 Commitment: 21 hours/week Role Responsibilities Develop comprehensive workspaces and files to simulate real-world finance tasks in Spain. Write detailed prompts and create grading rubrics for evaluating AI agents in finance. Evaluate the accuracy and depth of AI-generated content in finance to strengthen reasoning and rigor in model outputs . Collaborate with subj",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-expert-workflow-specialist",
+      "title": "Accounting Expert - Workflow Specialist",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 42,
+      "url": "https://himalayas.app/companies/mercor/jobs/accounting-expert-workflow-specialist?utm_source=api",
+      "skills": [
+        "Accounting",
+        "Audit"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Accounting Domain Intake — Shape Upcoming Accounting Engagements Type: Contract Compensation: $700 per task Location: Remote Role Responsibilities Complete a ~30-minute written intake about your accounting practice. Describe day-to-day workflows, time allocation, and core role workflows. Explain insider perspectives on field divisions, not textbook ones. Share \"invisible\" work aspects often missed by outsiders. Provide detailed and specific responses; accuracy matters more than polish. Qua",
+      "source": "Himalayas",
+      "source_note": "Source listing; verify eligibility and whether vacancy remains open",
+      "work_mode": "Remote · India eligible",
+      "match_group": "Possible matches"
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/accounting-specialist-workflow-analyst",
+      "title": "Accounting Specialist - Workflow Analyst",
+      "company": "Mercor",
+      "location": "Remote · India eligible",
+      "date": "2026-12-01",
+      "type": "Accounting / AP-AR",
+      "level": "Experience unconfirmed",
+      "experience": "Not stated; verify with employer",
+      "fresher_confirmed": false,
+      "fit_score": 42,
+      "url": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-workflow-analyst?utm_source=api",
+      "skills": [
+        "Accounting",
+        "Audit"
+      ],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Accounting Domain Intake — Shape Upcoming Accounting Engagements Type: Contract Compensation: $700 per task Location: Remote Role Responsibilities Complete a ~30-minute written intake about your accounting practice. Describe your day-to-day workflows, time allocation, and core role workflows. Explain the insider divisions of the accounting field, beyond textbook descriptions. Share the \"invisible\" aspects of your work often missed by outsiders. Provide detailed and specific responses; deta",
       "source": "Himalayas",
       "source_note": "Source listing; verify eligibility and whether vacancy remains open",
       "work_mode": "Remote · India eligible",
@@ -1101,7 +1102,7 @@
     {
       "source": "Himalayas/accounting/p3",
       "status": "ok",
-      "matches": 7
+      "matches": 6
     },
     {
       "source": "Himalayas/accounts payable/p1",
@@ -1116,7 +1117,7 @@
     {
       "source": "Himalayas/accounts payable/p3",
       "status": "ok",
-      "matches": 4
+      "matches": 5
     },
     {
       "source": "Himalayas/financial analyst/p1",
@@ -1126,12 +1127,12 @@
     {
       "source": "Himalayas/financial analyst/p2",
       "status": "ok",
-      "matches": 7
+      "matches": 6
     },
     {
       "source": "Himalayas/financial analyst/p3",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "source": "Himalayas/audit/p1",
@@ -1141,7 +1142,7 @@
     {
       "source": "Himalayas/audit/p2",
       "status": "ok",
-      "matches": 6
+      "matches": 5
     },
     {
       "source": "Himalayas/audit/p3",
@@ -1166,7 +1167,7 @@
     {
       "source": "Himalayas/tax/p2",
       "status": "ok",
-      "matches": 7
+      "matches": 6
     },
     {
       "source": "Himalayas/tax/p3",
